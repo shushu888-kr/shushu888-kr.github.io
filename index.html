@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6120042257660933" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClearCalc Lab — 무료 계산기 모음 | 중국 결제 수수료 · AI 비용</title>
+<meta name="description" content="ClearCalc Lab은 중국 여행·유학 중 알리페이·위챗페이 결제 수수료를 비교하는 계산기와, AI 요금제·API 토큰 비용을 비교하는 계산기를 무료로 제공합니다. 회원가입 없이 브라우저에서 바로 사용하세요.">
+<link rel="canonical" href="https://shushu888-kr.github.io/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M10 10h12M10 16h12M10 22h6' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearCalc Lab">
+<meta property="og:url" content="https://shushu888-kr.github.io/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="ClearCalc Lab — 무료 계산기 모음">
+<meta property="og:description" content="중국 결제 수수료 계산기와 AI 비용 계산기를 한곳에서. 로그인 없이 바로 쓰는 무료 웹 계산기.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="ClearCalc Lab — 무료 계산기 모음">
+<meta name="twitter:description" content="중국 결제 수수료 계산기와 AI 비용 계산기를 한곳에서. 로그인 없이 바로 쓰는 무료 웹 계산기.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ClearCalc Lab",
+  "url": "https://shushu888-kr.github.io/",
+  "description": "중국 결제 수수료와 AI 비용을 비교하는 무료 웹 계산기 모음",
+  "publisher": { "@type": "Organization", "name": "TrueBridge Group" },
+  "hasPart": [
+    {
+      "@type": "WebApplication",
+      "name": "China Pay Calculator",
+      "url": "https://shushu888-kr.github.io/China-pay-calculator/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "AI Cost Calculator",
+      "url": "https://shushu888-kr.github.io/ai-cost-calculator/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #0f172a;
+    --mute: #64748b;
+    --bg: #ffffff;
+    --fog: #f8fafc;
+    --hair: #e2e8f0;
+    --ind: #4f46e5;
+    --sky: #2563eb;
+    --ind-soft: #eef2ff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--ind); outline-offset: 3px; border-radius: 6px;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(255,255,255,0.92);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--hair);
+  }
+  .header-inner { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; letter-spacing: -0.02em; }
+  .brand-mark {
+    width: 30px; height: 30px; border-radius: 9px;
+    background: linear-gradient(135deg, var(--ind), var(--sky));
+    color: #fff; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  }
+  .nav { display: none; gap: 22px; font-size: 14px; color: var(--mute); }
+  .nav a:hover { color: var(--ink); }
+  .lang-switch {
+    display: inline-flex; padding: 3px; border-radius: 999px;
+    background: var(--fog); border: 1px solid var(--hair); flex: none;
+  }
+  .lang-btn {
+    border: 0; background: transparent; color: var(--mute);
+    padding: 5px 11px; border-radius: 999px; font-size: 12px; font-weight: 600; cursor: pointer;
+    font-family: inherit;
+  }
+  .lang-btn[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 3px rgba(15,23,42,0.12); }
+
+  /* Hero */
+  .hero { padding: 48px 0 32px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 6px 13px; border-radius: 999px;
+    background: var(--ind-soft); border: 1px solid #e0e7ff;
+    color: var(--ind); font-size: 12px; font-weight: 600;
+  }
+  .badge-dot { width: 6px; height: 6px; border-radius: 50%; background: linear-gradient(135deg, var(--ind), var(--sky)); }
+  h1 { margin-top: 18px; font-size: 31px; line-height: 1.26; font-weight: 800; letter-spacing: -0.03em; max-width: 680px; }
+  .hero-sub { margin-top: 14px; font-size: 16px; color: var(--mute); max-width: 580px; }
+
+  /* Cards */
+  .tools-sec { padding: 8px 0 56px; }
+  .tools-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .tool-card {
+    background: #fff; border: 1px solid var(--hair); border-radius: 20px; padding: 26px;
+    display: flex; flex-direction: column;
+    transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+  }
+  .tool-card:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -14px rgba(79,70,229,0.22); border-color: #c7d2fe; }
+  .tool-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .tool-icon {
+    width: 44px; height: 44px; border-radius: 12px;
+    background: var(--ind-soft); color: var(--ind);
+    display: inline-flex; align-items: center; justify-content: center; flex: none;
+  }
+  .tool-icon.blue { background: linear-gradient(135deg, var(--ind), var(--sky)); color: #fff; }
+  .status-pill {
+    font-size: 11px; font-weight: 700; color: #047857;
+    background: #ecfdf5; border: 1px solid #a7f3d0;
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .tool-card h3 { margin-top: 18px; font-size: 19px; font-weight: 700; letter-spacing: -0.02em; }
+  .tool-card .tool-kr { display: block; margin-top: 3px; font-size: 13.5px; font-weight: 600; color: #475569; }
+  .tool-card p { margin-top: 11px; font-size: 14.5px; color: var(--mute); }
+  .tags { margin-top: 15px; display: flex; flex-wrap: wrap; gap: 6px; list-style: none; }
+  .tags li {
+    font-size: 12px; font-weight: 600; color: var(--mute);
+    background: var(--fog); border: 1px solid var(--hair);
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .btn-open {
+    margin-top: 20px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    align-self: flex-start;
+    padding: 11px 18px; border-radius: 12px;
+    background: var(--ink); color: #fff; font-size: 13.5px; font-weight: 600;
+  }
+  .btn-open:hover { background: var(--ind); }
+  .card-links { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--mute); }
+  .card-links a { text-decoration: underline; text-underline-offset: 3px; }
+  .card-links a:hover { color: var(--ind); }
+
+  /* Content sections */
+  .sec { padding: 44px 0; border-top: 1px solid var(--hair); }
+  .sec.fog { background: var(--fog); }
+  .sec h2 { font-size: 20px; font-weight: 700; letter-spacing: -0.02em; }
+  .sec p { margin-top: 12px; font-size: 14.5px; color: #475569; max-width: 720px; }
+  .sec p + p { margin-top: 10px; }
+  .feat-grid { margin-top: 20px; display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .feat-item { background: #fff; border: 1px solid var(--hair); border-radius: 16px; padding: 20px; }
+  .feat-item strong { display: block; font-size: 15px; font-weight: 700; }
+  .feat-item span { display: block; margin-top: 5px; font-size: 13.5px; color: var(--mute); }
+
+  /* FAQ */
+  .faq { margin-top: 8px; max-width: 760px; }
+  .faq details { border-bottom: 1px solid var(--hair); padding: 14px 0; }
+  .faq summary {
+    font-size: 14.5px; font-weight: 700; cursor: pointer; list-style: none;
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--mute); font-weight: 600; flex: none; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin-top: 8px; font-size: 14px; color: var(--mute); }
+
+  /* Footer */
+  footer { padding: 30px 0 40px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--mute); }
+  .footer-grid { display: grid; grid-template-columns: 1fr; gap: 22px; }
+  .footer-brand strong { color: var(--ink); font-size: 14px; }
+  .footer-brand p { margin-top: 6px; }
+  .footer-col h4 { font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #94a3b8; }
+  .footer-col ul { list-style: none; margin-top: 8px; display: grid; gap: 6px; }
+  .footer-col a { text-decoration: underline; text-underline-offset: 3px; }
+  .footer-col a:hover { color: var(--ind); }
+  .footer-legal { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--hair); font-size: 12px; color: #94a3b8; }
+
+  @media (min-width: 720px) {
+    .hero { padding: 72px 0 40px; }
+    h1 { font-size: 42px; line-height: 1.2; }
+    .hero-sub { font-size: 17px; }
+    .nav { display: flex; }
+    .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .feat-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-inner">
+    <a href="./" class="brand" aria-label="ClearCalc Lab 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5h12M6 12h12M6 19h7"/></svg>
+      </span>
+      <span>ClearCalc Lab</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#calculators" data-i18n="nav_calc">계산기</a>
+      <a href="#about" data-i18n="nav_about">소개</a>
+      <a href="#faq" data-i18n="nav_faq">자주 묻는 질문</a>
+      <a href="mailto:dlwpgjs1123@icloud.com" data-i18n="nav_contact">문의</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="badge"><span class="badge-dot"></span><span data-i18n="badge">무료 웹 계산기 모음</span></p>
+      <h1 data-i18n="hero_title">돈이 오가는 계산,<br>헷갈리지 않게.</h1>
+      <p class="hero-sub" data-i18n="hero_sub">ClearCalc Lab은 여행과 업무에서 자주 마주치는 비용을 브라우저에서 바로 계산해 주는 무료 계산기 모음입니다. 로그인도, 앱 설치도 필요 없습니다.</p>
+    </div>
+  </section>
+
+  <section class="tools-sec" id="calculators">
+    <div class="wrap">
+      <div class="tools-grid">
+        <article class="tool-card">
+          <div class="tool-top">
+            <span class="tool-icon blue" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </span>
+            <span class="status-pill" data-i18n="live">운영 중</span>
+          </div>
+          <h3>China Pay Calculator</h3>
+          <span class="tool-kr" data-i18n="c1_kr">중국 결제 수수료 계산기</span>
+          <p data-i18n="c1_desc">중국 여행·유학 중 알리페이·위챗페이로 결제할 때, 트래블로그·트래블월렛·일반 카드 중 어느 카드가 실제로 얼마나 나오는지 수수료와 원화 금액으로 비교해 줍니다. 200위안 기준 3% 수수료와 적용 환율을 함께 볼 수 있습니다.</p>
+          <ul class="tags">
+            <li data-i18n="c1_t1">200위안 3% 수수료</li>
+            <li data-i18n="c1_t2">환율 반영</li>
+            <li data-i18n="c1_t3">카드별 금액 비교</li>
+          </ul>
+          <a href="https://shushu888-kr.github.io/China-pay-calculator/" class="btn-open" data-i18n="open1">계산기 열기 →</a>
+          <p class="card-links">
+            <a href="https://shushu888-kr.github.io/China-pay-calculator/about.html">About</a>
+            <a href="https://shushu888-kr.github.io/China-pay-calculator/contact.html">Contact</a>
+            <a href="https://shushu888-kr.github.io/China-pay-calculator/privacy.html">Privacy</a>
+          </p>
+        </article>
+
+        <article class="tool-card">
+          <div class="tool-top">
+            <span class="tool-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1L7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="2.6"/></svg>
+            </span>
+            <span class="status-pill" data-i18n="live">운영 중</span>
+          </div>
+          <h3>AI Cost Calculator</h3>
+          <span class="tool-kr" data-i18n="c2_kr">AI 요금제·API 비용 계산기</span>
+          <p data-i18n="c2_desc">ChatGPT, Claude, Gemini 등 주요 AI 서비스를 업무에 쓸 때, 요금제와 API 토큰 비용이 한 달에 얼마나 나올지 비교해 줍니다. 요청당 토큰 수와 하루 사용량을 넣으면 모델별 예상 비용을 나란히 보여 줍니다.</p>
+          <ul class="tags">
+            <li data-i18n="c2_t1">주요 모델 요금표</li>
+            <li data-i18n="c2_t2">월 예상 비용</li>
+            <li data-i18n="c2_t3">입력·출력 분리</li>
+          </ul>
+          <a href="https://shushu888-kr.github.io/ai-cost-calculator/" class="btn-open" data-i18n="open2">계산기 열기 →</a>
+          <p class="card-links">
+            <a href="https://shushu888-kr.github.io/ai-cost-calculator/about.html">About</a>
+            <a href="https://shushu888-kr.github.io/ai-cost-calculator/contact.html">Contact</a>
+            <a href="https://shushu888-kr.github.io/ai-cost-calculator/privacy.html">Privacy</a>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fog" id="about">
+    <div class="wrap">
+      <h2 data-i18n="about_title">ClearCalc Lab 소개</h2>
+      <p data-i18n="about_p1">ClearCalc Lab은 일상에서 자주 부딪히는 돈 계산을 조금 더 투명하게 만들어 보려고 만든 무료 웹 계산기 브랜드입니다. 여행지에서 카드 수수료가 얼마나 붙는지, AI 도구를 업무에 쓰면 한 달에 얼마가 나가는지 같은 질문은 검색해도 답이 제각각이라 직접 계산해 보는 편이 빠를 때가 많습니다.</p>
+      <p data-i18n="about_p2">그래서 계산기마다 무엇을 어떤 기준으로 계산하는지 화면에 그대로 적어 두었습니다. 환율이나 요금표는 각 계산기 안에 기준일과 출처를 함께 표시하며, 숫자가 바뀌면 그 값도 직접 고쳐서 볼 수 있습니다.</p>
+      <p data-i18n="about_p3">모든 계산기는 회원가입 없이 무료로 쓸 수 있고, 결과는 서버에 저장하지 않습니다. 사이트 운영은 Google AdSense 광고 수익으로 충당하고 있습니다. 광고는 계산 결과에 영향을 주지 않습니다.</p>
+      <div class="feat-grid">
+        <div class="feat-item">
+          <strong data-i18n="f1_t">가입 없이 바로</strong>
+          <span data-i18n="f1_d">링크만 열면 바로 계산됩니다. 계정을 만들 필요가 없습니다.</span>
+        </div>
+        <div class="feat-item">
+          <strong data-i18n="f2_t">휴대폰·PC 모두</strong>
+          <span data-i18n="f2_d">여행 중 휴대폰에서도, 작업 중 노트북에서도 같은 화면으로 볼 수 있습니다.</span>
+        </div>
+        <div class="feat-item">
+          <strong data-i18n="f3_t">기준을 직접 수정</strong>
+          <span data-i18n="f3_d">환율이나 요금이 달라지면 내 조건에 맞게 값을 바꿔 확인할 수 있습니다.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <h2 data-i18n="faq_title">자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary data-i18n="q1">계산기를 쓰려면 돈을 내야 하나요?</summary>
+          <p data-i18n="a1">아니요. ClearCalc Lab의 모든 계산기는 무료이며, 회원가입이나 결제 정보 입력 없이 사용할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="q2">입력한 금액이 서버에 저장되나요?</summary>
+          <p data-i18n="a2">저장되지 않습니다. 계산은 사용자의 브라우저 안에서 이루어지고, 입력값을 모아 두지 않습니다. 자세한 내용은 각 계산기의 Privacy 페이지에 정리해 두었습니다.</p>
+        </details>
+        <details>
+          <summary data-i18n="q3">환율과 요금표는 언제 기준인가요?</summary>
+          <p data-i18n="a3">각 계산기 화면에 기준일과 참고한 출처를 표시합니다. 실제 결제 금액은 카드사 정산 환율과 가맹점 조건에 따라 달라질 수 있어, 계산 결과는 참고용으로 봐 주세요.</p>
+        </details>
+        <details>
+          <summary data-i18n="q4">계산이 이상하거나 페이지에 문제가 있으면 어떻게 하나요?</summary>
+          <p data-i18n="a4">dlwpgjs1123@icloud.com으로 알려 주시면 확인하겠습니다. 어떤 계산기에서 어떤 값을 넣었을 때 문제가 있었는지 함께 적어 주시면 도움이 됩니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>ClearCalc Lab · TrueBridge Group</strong>
+        <p data-i18n="footer_note">일상의 돈 계산을 위한 무료 웹 계산기</p>
+        <p data-i18n="footer_mail">문의: <a href="mailto:dlwpgjs1123@icloud.com">dlwpgjs1123@icloud.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>China Pay Calculator</h4>
+        <ul>
+          <li><a href="https://shushu888-kr.github.io/China-pay-calculator/">계산기</a></li>
+          <li><a href="https://shushu888-kr.github.io/China-pay-calculator/about.html">About</a></li>
+          <li><a href="https://shushu888-kr.github.io/China-pay-calculator/contact.html">Contact</a></li>
+          <li><a href="https://shushu888-kr.github.io/China-pay-calculator/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>AI Cost Calculator</h4>
+        <ul>
+          <li><a href="https://shushu888-kr.github.io/ai-cost-calculator/">계산기</a></li>
+          <li><a href="https://shushu888-kr.github.io/ai-cost-calculator/about.html">About</a></li>
+          <li><a href="https://shushu888-kr.github.io/ai-cost-calculator/contact.html">Contact</a></li>
+          <li><a href="https://shushu888-kr.github.io/ai-cost-calculator/privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-legal">© 2026 ClearCalc Lab. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    ko: {
+      nav_calc: '계산기', nav_about: '소개', nav_faq: '자주 묻는 질문', nav_contact: '문의',
+      badge: '무료 웹 계산기 모음',
+      hero_title: '돈이 오가는 계산,\n헷갈리지 않게.',
+      hero_sub: 'ClearCalc Lab은 여행과 업무에서 자주 마주치는 비용을 브라우저에서 바로 계산해 주는 무료 계산기 모음입니다. 로그인도, 앱 설치도 필요 없습니다.',
+      live: '운영 중',
+      c1_kr: '중국 결제 수수료 계산기',
+      c1_desc: '중국 여행·유학 중 알리페이·위챗페이로 결제할 때, 트래블로그·트래블월렛·일반 카드 중 어느 카드가 실제로 얼마나 나오는지 수수료와 원화 금액으로 비교해 줍니다. 200위안 기준 3% 수수료와 적용 환율을 함께 볼 수 있습니다.',
+      c1_t1: '200위안 3% 수수료', c1_t2: '환율 반영', c1_t3: '카드별 금액 비교', open1: '계산기 열기 →',
+      c2_kr: 'AI 요금제·API 비용 계산기',
+      c2_desc: 'ChatGPT, Claude, Gemini 등 주요 AI 서비스를 업무에 쓸 때, 요금제와 API 토큰 비용이 한 달에 얼마나 나올지 비교해 줍니다. 요청당 토큰 수와 하루 사용량을 넣으면 모델별 예상 비용을 나란히 보여 줍니다.',
+      c2_t1: '주요 모델 요금표', c2_t2: '월 예상 비용', c2_t3: '입력·출력 분리', open2: '계산기 열기 →',
+      about_title: 'ClearCalc Lab 소개',
+      about_p1: 'ClearCalc Lab은 일상에서 자주 부딪히는 돈 계산을 조금 더 투명하게 만들어 보려고 만든 무료 웹 계산기 브랜드입니다. 여행지에서 카드 수수료가 얼마나 붙는지, AI 도구를 업무에 쓰면 한 달에 얼마가 나가는지 같은 질문은 검색해도 답이 제각각이라 직접 계산해 보는 편이 빠를 때가 많습니다.',
+      about_p2: '그래서 계산기마다 무엇을 어떤 기준으로 계산하는지 화면에 그대로 적어 두었습니다. 환율이나 요금표는 각 계산기 안에 기준일과 출처를 함께 표시하며, 숫자가 바뀌면 그 값도 직접 고쳐서 볼 수 있습니다.',
+      about_p3: '모든 계산기는 회원가입 없이 무료로 쓸 수 있고, 결과는 서버에 저장하지 않습니다. 사이트 운영은 Google AdSense 광고 수익으로 충당하고 있습니다. 광고는 계산 결과에 영향을 주지 않습니다.',
+      f1_t: '가입 없이 바로', f1_d: '링크만 열면 바로 계산됩니다. 계정을 만들 필요가 없습니다.',
+      f2_t: '휴대폰·PC 모두', f2_d: '여행 중 휴대폰에서도, 작업 중 노트북에서도 같은 화면으로 볼 수 있습니다.',
+      f3_t: '기준을 직접 수정', f3_d: '환율이나 요금이 달라지면 내 조건에 맞게 값을 바꿔 확인할 수 있습니다.',
+      faq_title: '자주 묻는 질문',
+      q1: '계산기를 쓰려면 돈을 내야 하나요?',
+      a1: '아니요. ClearCalc Lab의 모든 계산기는 무료이며, 회원가입이나 결제 정보 입력 없이 사용할 수 있습니다.',
+      q2: '입력한 금액이 서버에 저장되나요?',
+      a2: '저장되지 않습니다. 계산은 사용자의 브라우저 안에서 이루어지고, 입력값을 모아 두지 않습니다. 자세한 내용은 각 계산기의 Privacy 페이지에 정리해 두었습니다.',
+      q3: '환율과 요금표는 언제 기준인가요?',
+      a3: '각 계산기 화면에 기준일과 참고한 출처를 표시합니다. 실제 결제 금액은 카드사 정산 환율과 가맹점 조건에 따라 달라질 수 있어, 계산 결과는 참고용으로 봐 주세요.',
+      q4: '계산이 이상하거나 페이지에 문제가 있으면 어떻게 하나요?',
+      a4: 'dlwpgjs1123@icloud.com으로 알려 주시면 확인하겠습니다. 어떤 계산기에서 어떤 값을 넣었을 때 문제가 있었는지 함께 적어 주시면 도움이 됩니다.',
+      footer_note: '일상의 돈 계산을 위한 무료 웹 계산기',
+      footer_mail: '문의: <a href="mailto:dlwpgjs1123@icloud.com">dlwpgjs1123@icloud.com</a>'
+    },
+    en: {
+      nav_calc: 'Calculators', nav_about: 'About', nav_faq: 'FAQ', nav_contact: 'Contact',
+      badge: 'Free Web Calculators',
+      hero_title: 'Money math,\nwithout the guesswork.',
+      hero_sub: 'ClearCalc Lab is a small collection of free browser calculators for the costs that come up while travelling and working. No sign-up, no installs.',
+      live: 'Live',
+      c1_kr: 'China card fee calculator',
+      c1_desc: 'Paying with Alipay or WeChat Pay in China? Compare Travelog, Travel Wallet and standard cards to see the fees and the actual total in your currency, including the 3% fee above 200 CNY and the exchange rate used.',
+      c1_t1: '200 CNY / 3% fee', c1_t2: 'Exchange rate included', c1_t3: 'Card-by-card totals', open1: 'Open calculator →',
+      c2_kr: 'AI plan & API cost calculator',
+      c2_desc: 'Estimate what ChatGPT, Claude, Gemini and other AI services cost per month. Enter tokens per request and daily volume to compare expected spending across models and plans.',
+      c2_t1: 'Model price table', c2_t2: 'Monthly estimate', c2_t3: 'Input & output split', open2: 'Open calculator →',
+      about_title: 'About ClearCalc Lab',
+      about_p1: 'ClearCalc Lab is a free web calculator brand built to make everyday money math a little more transparent. Questions like how much a card fee adds to a purchase abroad, or what an AI tool really costs per month at work, rarely get one clear answer from a search, so running the numbers yourself is often faster.',
+      about_p2: 'Each calculator states what it calculates and on which basis. Exchange rates and price tables are shown with the date and source used, and you can edit those numbers to match your own situation.',
+      about_p3: 'Every calculator is free to use without an account, and your inputs are not stored on a server. The site is funded by Google AdSense advertising, which does not affect any calculation result.',
+      f1_t: 'No sign-up', f1_d: 'Open the link and start calculating. No account needed.',
+      f2_t: 'Phone and desktop', f2_d: 'The same clean layout on a phone while travelling or a laptop at work.',
+      f3_t: 'Editable assumptions', f3_d: 'Change the rate or price figures to match your own card or plan.',
+      faq_title: 'Frequently asked',
+      q1: 'Do I have to pay to use the calculators?',
+      a1: 'No. Every ClearCalc Lab calculator is free and needs no account or payment details.',
+      q2: 'Are my numbers stored on a server?',
+      a2: 'No. Calculations run inside your browser and inputs are not collected. Each calculator\u2019s Privacy page explains this in detail.',
+      q3: 'How current are the rates and prices?',
+      a3: 'Each calculator shows the date and source of the figures it uses. Your actual charge can differ with your card issuer\u2019s settlement rate and the merchant\u2019s terms, so treat the result as a reference.',
+      q4: 'How do I report a wrong result or a broken page?',
+      a4: 'Email dlwpgjs1123@icloud.com with the calculator, the values you entered and what looked wrong, and we will look into it.',
+      footer_note: 'Free web calculators for everyday money math',
+      footer_mail: 'Contact: <a href="mailto:dlwpgjs1123@icloud.com">dlwpgjs1123@icloud.com</a>'
+    }
+  };
+  var titles = {
+    ko: 'ClearCalc Lab — 무료 계산기 모음 | 중국 결제 수수료 · AI 비용',
+    en: 'ClearCalc Lab — Free web calculators for card fees and AI costs'
+  };
+
+  function setLang(lang) {
+    if (!T[lang]) return;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var v = T[lang][el.dataset.i18n];
+      if (v == null) return;
+      if (el.dataset.i18n === 'footer_mail') { el.innerHTML = v; return; }
+      if (v.indexOf('\n') !== -1) { el.innerHTML = v.replace(/\n/g, '<br>'); return; }
+      el.textContent = v;
+    });
+    document.querySelectorAll('.lang-btn').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+    });
+    document.title = titles[lang];
+  }
+
+  document.querySelectorAll('.lang-btn').forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.dataset.lang); });
+  });
+  if ((navigator.language || '').toLowerCase().indexOf('ko') !== 0) setLang('en');
+})();
+</script>
+</body>
+</html>
