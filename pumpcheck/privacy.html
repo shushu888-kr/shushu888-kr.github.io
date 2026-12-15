@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>PumpCheck — Privacy Policy</title>
+<meta name="description" content="How PumpCheck handles your photos, check-ins and subscriptions. No account, nothing stored on a server, photos leave the iPhone only when you ask for an AI report.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#doc">Skip to the policy</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">PumpCheck <small>Legal</small></a>
+    <nav class="site-nav" aria-label="Legal documents">
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main id="doc">
+  <div class="wrap">
+    <p class="eyebrow">Privacy Policy</p>
+    <h1>PumpCheck Privacy Policy</h1>
+
+    <ul class="meta">
+      <li><strong>Effective date:</strong> December 13, 2026</li>
+      <li><strong>Last updated:</strong> December 13, 2026</li>
+      <li><strong>Applies to:</strong> PumpCheck for iOS, version 1.0 and later (bundle identifier <code>com.truebridge.pumpcheck</code>)</li>
+    </ul>
+
+    <p class="lede">
+      PumpCheck is made by TrueBridge Group (“TrueBridge”, “we”, “us”), an independent app studio based in the
+      Republic of Korea. This policy explains every piece of information the app handles, where it goes, how long it
+      stays, and how you can remove it.
+    </p>
+
+    <p>
+      If anything here is unclear, write to <a href="mailto:hello@koreanlaunchstudio.com"><strong>hello@koreanlaunchstudio.com</strong></a>
+      and we will answer.
+    </p>
+
+    <div class="callout">
+      <strong>In one line:</strong> there is no account, your photos stay on your iPhone, and the only thing that ever
+      leaves the device is the pair of photos you send for an AI report — after you agree to it.
+    </div>
+
+    <h2 id="s1">1. The short version</h2>
+    <ul>
+      <li><strong>There is no account.</strong> No sign-up, no email, no password, no profile.</li>
+      <li><strong>Your photos and check-ins stay on your iPhone.</strong> They are stored inside the app’s private
+        folder and are not uploaded when you take, keep, compare, or delete them.</li>
+      <li><strong>Photos leave the device only when you ask for an AI report, and only after you agree.</strong> Two
+        photos are resized and sent once, over HTTPS. Our relay keeps no copy. The AI provider that writes the report
+        deletes the request within 30 days and does not train on it.</li>
+      <li><strong>We run no analytics, no advertising, and no tracking.</strong> We do not sell or share personal
+        information, and we do not ask for permission to track you across apps.</li>
+      <li><strong>You can delete everything from inside the app</strong>, at any time, without contacting us.</li>
+      <li><strong>Video, face masks and lighting corrections are made on your device.</strong> The timelapse video is
+        encoded by your iPhone, and a face mask you set is applied to the image file itself before it is shared, added
+        to a video, or sent for a report. We never receive the unmasked original.</li>
+    </ul>
+
+    <h2 id="s2">2. What the app stores on your device</h2>
+    <p>
+      PumpCheck saves the following in its own private storage on your iPhone — an SQLite database and image files
+      inside the app sandbox (<code>Documents/pumpcheck/…</code>), which other apps cannot read:
+    </p>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">What</th><th scope="col">Why it exists</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Check-in photos you take or pick</td>
+            <td>The weekly record, the ghost overlay in the camera, and side-by-side comparisons</td>
+          </tr>
+          <tr>
+            <td>Check-in details: date and time, image dimensions, camera facing</td>
+            <td>Ordering the timeline and counting weeks</td>
+          </tr>
+          <tr>
+            <td>Optional weight and optional note you type</td>
+            <td>Your own tracking; both fields are skippable</td>
+          </tr>
+          <tr>
+            <td>Custom poses you build (joint positions, or a photo you framed)</td>
+            <td>Reusing a pose as a camera guide</td>
+          </tr>
+          <tr>
+            <td>Camera preferences (ghost opacity, mirror, grid, selected pose)</td>
+            <td>Remembering how you like the camera</td>
+          </tr>
+          <tr>
+            <td>Whether you agreed to send photos for an AI report (a single flag)</td>
+            <td>Not showing the same disclosure twice</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      <strong>None of the above is transmitted anywhere.</strong> There is no server database, no account identifier,
+      no device identifier, and no advertising identifier in this data. When a photo is saved, it is re-encoded first
+      so that EXIF metadata — GPS location, capture time, device model, and similar — is removed; only the pixels
+      remain.
+    </p>
+
+    <h2 id="s3">3. What leaves your iPhone, and only when you ask</h2>
+
+    <h3 id="s31">3.1 AI change report (the only outbound transfer of photos)</h3>
+    <p>
+      When — and only when — you tap <strong>Generate report</strong> after agreeing to the on-screen disclosure,
+      PumpCheck:
+    </p>
+    <ol>
+      <li>re-encodes the two selected photos on your device to JPEG, longest edge 1024 px, quality 0.7 — if you have a
+        face mask on either frame, the masked version is what gets encoded;</li>
+      <li>encodes them and sends them <strong>once</strong>, in a single HTTPS request, to our relay (a Cloudflare
+        Worker);</li>
+      <li>the relay passes them to <strong>Anthropic’s Claude vision API</strong>, which returns a written report;</li>
+      <li>the app shows the report on screen and does not save it.</li>
+    </ol>
+
+    <p>
+      What is <strong>not</strong> included in that request: your weight, your note, your name, your email, your Apple
+      ID, your photo filenames, or your location. There is no account to attach the request to.
+    </p>
+
+    <p>Two technical values travel with the request:</p>
+    <ul>
+      <li>a <strong>one-time nonce and a digest</strong>, so the relay can reject replayed or altered requests;</li>
+      <li>an <strong>anonymous RevenueCat app user ID</strong> (an installation identifier such as
+        <code>$RCAnonymousID:…</code>), so the relay can confirm with RevenueCat that an active subscription exists
+        before spending an AI call. It is not your name, email, Apple ID, or advertising ID.</li>
+    </ul>
+
+    <h3 id="s32">3.2 How long each party keeps it</h3>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Party</th><th scope="col">Role</th><th scope="col">What it keeps</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Your iPhone</td>
+            <td>Origin and destination</td>
+            <td>Photos and check-ins until you delete them; the report is never saved</td>
+          </tr>
+          <tr>
+            <td>Our relay (Cloudflare Workers)</td>
+            <td>Passes the request through</td>
+            <td><strong>Nothing.</strong> No database, no image store, no report store, and no request-body logging</td>
+          </tr>
+          <tr>
+            <td>Cloudflare, Inc.</td>
+            <td>Infrastructure provider for the relay</td>
+            <td>Standard connection metadata (such as IP address and timestamps) processed to deliver the request and
+              block abuse, under Cloudflare’s own terms</td>
+          </tr>
+          <tr>
+            <td>Anthropic</td>
+            <td>Writes the report from the two photos</td>
+            <td>Anthropic’s commercial API terms state that inputs are <strong>not used to train its models</strong> and
+              are deleted <strong>within 30 days</strong>, except where retention is required for legal compliance or
+              abuse prevention</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      We do not use your photos or reports to train any model, to build a profile, or for any purpose other than
+      producing the report you asked for.
+    </p>
+
+    <h3 id="s33">3.3 Consent, and taking it back</h3>
+    <p>
+      The disclosure appears before your first report and must be accepted with a tap; nothing is pre-sent. Your answer
+      is stored on the device only. You can withdraw it at any time in
+      <strong>Privacy → AI report consent → Withdraw consent</strong>. The next report then shows the disclosure again
+      and sends nothing until you agree. Deleting all data (below) also clears this consent.
+    </p>
+
+    <h2 id="s4">4. Purchases and subscriptions</h2>
+    <p>
+      Subscriptions and the one-time purchase are sold through Apple’s App Store. <strong>Apple processes your payment;
+      we never see your card number, billing address, or Apple ID.</strong>
+    </p>
+    <p>To know whether a paid feature should unlock, the app uses <strong>RevenueCat, Inc.</strong>, which receives:</p>
+    <ul>
+      <li>the anonymous app user ID described above;</li>
+      <li>the App Store receipt and subscription status for that ID.</li>
+    </ul>
+    <p>
+      RevenueCat uses this only to validate entitlements and restore purchases, under its own privacy policy. We do not
+      receive your payment details, and we do not connect purchase data to any identity.
+    </p>
+
+    <h2 id="s5">5. What we do not do</h2>
+    <ul>
+      <li>No account system, and no collection of names, emails, phone numbers, or contacts.</li>
+      <li>No analytics or crash-reporting SDK, no advertising SDK, no attribution SDK.</li>
+      <li>No tracking across apps or websites, and no App Tracking Transparency prompt, because we do not track you.</li>
+      <li>No access to your Health data, location, microphone, or calendar. Camera and photo-library access is requested
+        only when you take or pick a photo, and the app explains why at that moment.</li>
+      <li>No sale of personal information, and no “sharing” for cross-context behavioral advertising, as those terms
+        are defined under California law.</li>
+      <li>No use of your photos for facial recognition, identity verification, or biometric identification of any kind.</li>
+    </ul>
+
+    <h2 id="s6">6. Keeping and deleting your data</h2>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Action</th><th scope="col">What happens</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Delete one check-in</td>
+            <td>The image file is deleted and the database row is removed; freed database pages are zeroed and the
+              write-ahead log is flushed</td>
+          </tr>
+          <tr>
+            <td><strong>Privacy → Delete all data</strong></td>
+            <td>Every photo, check-in, note, weight, custom pose, preference and the consent flag is deleted; the
+              database is compacted and temporary image caches are cleared</td>
+          </tr>
+          <tr>
+            <td>Withdraw AI consent</td>
+            <td>The consent flag is cleared; previously sent photos are already gone from our side (see §3.2)</td>
+          </tr>
+          <tr>
+            <td>Delete the app</td>
+            <td>iOS removes the app’s sandbox, including all of the above</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      Deletion is immediate and local, and there is no server copy for us to delete. Two things sit outside the app and
+      are controlled by you:
+    </p>
+    <ul>
+      <li><strong>iCloud Backup.</strong> If iCloud Backup is on, Apple may include the app’s files in your device
+        backup. That backup belongs to your Apple account, not to us. You can turn iCloud Backup off, or exclude app
+        data, in iOS Settings.</li>
+      <li><strong>Your own copies.</strong> A share card or image you exported through the iOS share sheet, or a
+        screenshot, lives wherever you sent it.</li>
+    </ul>
+
+    <h2 id="s7">7. Your privacy rights</h2>
+    <p>
+      Depending on where you live, you may have the right to access, correct, delete, or receive a copy of your personal
+      information, to object to or restrict certain processing, and to withdraw consent.
+    </p>
+    <p>
+      In practice, PumpCheck holds almost nothing about you that we could look up: there is no account, and the app’s
+      data is on your device. Most requests are therefore answered by the in-app controls in §6. If you believe we hold
+      something about you — for example, a support email you sent us — write to
+      <a href="mailto:hello@koreanlaunchstudio.com"><strong>hello@koreanlaunchstudio.com</strong></a> and we will respond within the
+      period required by applicable law (30 days for California requests, one month under the GDPR, unless an extension
+      applies).
+    </p>
+    <p>
+      <strong>California (CCPA/CPRA).</strong> In the past 12 months we have not sold or shared personal information,
+      and we do not knowingly sell or share the personal information of consumers under 16. The categories we handle
+      are: identifiers (the anonymous app user ID), commercial information (subscription status), and photos you choose
+      to send for a report (which may be considered sensitive personal information). We use them only to provide the
+      service you requested — never to infer characteristics, advertise, or train models. We will not discriminate
+      against you for exercising your rights. You may use an authorized agent; we may ask for proof of authorization.
+    </p>
+    <p>
+      <strong>EEA, UK and Switzerland (GDPR).</strong> We rely on your <strong>consent</strong> to send photos for a
+      report (which you can withdraw at any time), on <strong>performance of a contract</strong> to provide purchases,
+      and on our <strong>legitimate interests</strong> in keeping the relay secure and abuse-free. Photos sent for a
+      report are processed in the United States by Cloudflare and Anthropic under contractual safeguards; the report
+      itself is not stored by us. You also have the right to lodge a complaint with your local supervisory authority.
+    </p>
+    <p>
+      <strong>Korea (PIPA).</strong> You may request access to, correction of, or deletion of your personal information,
+      and suspension of its processing, at the address above. PumpCheck does not collect a resident registration
+      number, and does not transfer personal information to a third party for any purpose other than the processing
+      described in §3.
+    </p>
+
+    <h2 id="s8">8. Children</h2>
+    <p>
+      PumpCheck is intended for people <strong>17 and older</strong> and is not directed to children. We do not
+      knowingly collect personal information from anyone under <strong>13</strong>. Because there is no account and
+      photos stay on the device, we do not hold a child’s information in any form we could identify; if you believe a
+      child has used the app and sent a photo for a report, write to us and we will help you address it, and confirm
+      what we can about deletion by our providers.
+    </p>
+
+    <h2 id="s9">9. Health and medical information</h2>
+    <p>
+      PumpCheck is a fitness tracking app, <strong>not a medical device</strong>. It does not diagnose, treat, cure, or
+      prevent any condition, and it is not a covered entity or business associate under HIPAA. The AI report is a
+      visual estimate derived from two photographs and may be wrong. See the
+      <a href="terms.html#s5">Terms of Service</a> for the full disclaimer.
+    </p>
+
+    <h2 id="s10">10. Security</h2>
+    <ul>
+      <li>Photos, notes and check-ins live in the app sandbox, protected by iOS file protection and app isolation.</li>
+      <li>All network traffic is HTTPS only; the app refuses any non-HTTPS report endpoint and does not fall back to an
+        insecure path.</li>
+      <li>No AI provider key exists in the app; the relay holds it server-side, so the app cannot be used as a free
+        proxy for the model by anyone who inspects the binary.</li>
+      <li>Photos are re-encoded to strip EXIF before they are stored, and again before they are sent.</li>
+      <li>Deleted data is removed with secure deletion, write-ahead-log flushing, and database compaction.</li>
+    </ul>
+    <p>
+      Honest limits: the local database is not separately encrypted, so a jailbroken device or a forensic tool with
+      physical access could read stored weights and notes; screenshots and screen recordings you take are outside our
+      control; and no system is perfectly secure. If we learn of a breach affecting personal information, we will
+      notify you and the relevant authorities as required by law.
+    </p>
+
+    <h2 id="s11">11. Changes to this policy</h2>
+    <p>
+      If we change how data is handled — for example, if a future version adds a feature that sends more than two photos
+      — we will update this page, change the “Last updated” date, and disclose the change in the app before the new
+      processing begins. Continuing to use the app after an update means you accept the updated policy; where the law
+      requires consent, we will ask again.
+    </p>
+
+    <h2 id="s12">12. Contact</h2>
+    <p>
+      <strong>TrueBridge Group — PumpCheck</strong><br>
+      Republic of Korea<br>
+      Email: <a href="mailto:hello@koreanlaunchstudio.com"><strong>hello@koreanlaunchstudio.com</strong></a>
+    </p>
+    <p>We answer privacy questions in English or Korean.</p>
+
+    <hr>
+    <p class="meta">
+      <a href="index.html">Legal home</a> · <a href="terms.html">Terms of Service</a> ·
+      <a href="privacy.html">Privacy Policy</a>
+    </p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 TrueBridge Group · PumpCheck</span>
+    <span><a href="index.html">Legal</a> · <a href="terms.html">Terms of Service</a></span>
+  </div>
+</footer>
+</body>
+</html>
