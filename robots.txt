@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shushu888-kr.github.io/sitemap.xml
