@@ -177,6 +177,16 @@
   .faq summary::after { content: "+"; color: var(--mute); font-weight: 600; flex: none; }
   .faq details[open] summary::after { content: "–"; }
   .faq details p { margin-top: 8px; font-size: 14px; color: var(--mute); }
+  .guide-grid { margin-top: 18px; display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .guide-card { display: block; background: #fff; border: 1px solid var(--hair); border-radius: 18px; padding: 22px; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .guide-card:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -14px rgba(79,70,229,0.22); border-color: #c7d2fe; text-decoration: none; }
+  .guide-card .gk { display: inline-block; font-size: 11.5px; font-weight: 700; color: var(--ind); background: var(--ind-soft); border: 1px solid #e0e7ff; border-radius: 999px; padding: 3px 9px; margin-bottom: 10px; }
+  .guide-card b { display: block; font-size: 16px; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); }
+  .guide-card span.gd { display: block; margin-top: 6px; font-size: 13.5px; color: var(--mute); }
+  .guide-all { margin-top: 18px; display: inline-flex; align-items: center; gap: 4px; font-size: 13.5px; font-weight: 600; color: var(--ind); }
+  .footer-site { margin-top: 8px; font-size: 12.5px; }
+  .footer-site a { text-decoration: underline; text-underline-offset: 3px; }
+  .footer-site a:hover { color: var(--ind); }
 
   /* Footer */
   footer { padding: 30px 0 40px; border-top: 1px solid var(--hair); font-size: 13px; color: var(--mute); }
@@ -195,6 +205,8 @@
     .hero-sub { font-size: 17px; }
     .nav { display: flex; }
     .tools-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .guide-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .feat-grid.four { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .feat-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .footer-grid { grid-template-columns: 1.4fr 1fr 1fr; gap: 28px; }
   }
@@ -212,9 +224,10 @@
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#calculators" data-i18n="nav_calc">계산기</a>
+      <a href="#guides" data-i18n="nav_guides">가이드</a>
       <a href="#about" data-i18n="nav_about">소개</a>
       <a href="#faq" data-i18n="nav_faq">자주 묻는 질문</a>
-      <a href="mailto:hello@koreanlaunchstudio.com" data-i18n="nav_contact">문의</a>
+      <a href="contact.html" data-i18n="nav_contact">문의</a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language">
       <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">한국어</button>
@@ -255,6 +268,7 @@
             <a href="https://shushu888-kr.github.io/China-pay-calculator/about.html">About</a>
             <a href="https://shushu888-kr.github.io/China-pay-calculator/contact.html">Contact</a>
             <a href="https://shushu888-kr.github.io/China-pay-calculator/privacy.html">Privacy</a>
+            <a href="China-pay-calculator/alipay-wechat-fee-guide.html" data-i18n="c1_guide">수수료 가이드</a>
           </p>
         </article>
 
@@ -278,9 +292,30 @@
             <a href="https://shushu888-kr.github.io/ai-cost-calculator/about.html">About</a>
             <a href="https://shushu888-kr.github.io/ai-cost-calculator/contact.html">Contact</a>
             <a href="https://shushu888-kr.github.io/ai-cost-calculator/privacy.html">Privacy</a>
+            <a href="ai-cost-calculator/cost-examples.html" data-i18n="c2_guide">Cost examples</a>
           </p>
         </article>
       </div>
+    </div>
+  </section>
+
+  <section class="sec" id="guides">
+    <div class="wrap">
+      <h2 data-i18n="guides_title">가이드</h2>
+      <p data-i18n="guides_sub">계산기가 어떤 기준으로 숫자를 내는지, 수수료와 요금 구조가 어떻게 생겼는지 끝까지 읽을 수 있게 정리했어요.</p>
+      <div class="guide-grid">
+        <a class="guide-card" href="guides/calculator-guide.html">
+          <span class="gk" data-i18n="g1_k">계산기 사용법</span>
+          <b data-i18n="g1_t">ClearCalc Lab 계산기 사용 가이드</b>
+          <span class="gd" data-i18n="g1_d">입력칸의 뜻, 결과 화면 읽는 법, 기본값으로 계산한 예시, 결과를 정확하게 만드는 다섯 가지 습관.</span>
+        </a>
+        <a class="guide-card" href="guides/payment-fee-basics.html">
+          <span class="gk" data-i18n="g2_k">수수료 구조</span>
+          <b data-i18n="g2_t">해외 결제 수수료는 왜 세 번 붙을까</b>
+          <span class="gd" data-i18n="g2_d">환전·국제브랜드·해외서비스·플랫폼 수수료와 DCC를 구분하고, "수수료 0원" 문구를 읽는 법.</span>
+        </a>
+      </div>
+      <a class="guide-all" href="guides/" data-i18n="guides_all">가이드 전체 보기 →</a>
     </div>
   </section>
 
@@ -290,6 +325,7 @@
       <p data-i18n="about_p1">ClearCalc Lab은 일상에서 자주 부딪히는 돈 계산을 조금 더 투명하게 만들려고 시작한 무료 웹 계산기예요. 여행지에서 카드 수수료가 얼마나 붙는지, AI 도구를 업무에 쓰면 한 달에 얼마가 나가는지 같은 질문은 검색해도 답이 제각각이라, 직접 계산해 보는 편이 빠를 때가 많아요.</p>
       <p data-i18n="about_p2">그래서 계산기마다 무엇을 어떤 기준으로 계산하는지 화면에 그대로 적어 뒀어요. 환율이나 요금표는 기준일과 출처를 함께 표시하고, 숫자가 바뀌면 그 값도 직접 고쳐서 볼 수 있어요.</p>
       <p data-i18n="about_p3">모든 계산기는 회원가입 없이 무료로 쓸 수 있고, 결과는 서버에 저장하지 않아요. 사이트 운영은 Google AdSense 광고 수익으로 충당해요. 광고가 계산 결과에 영향을 주지는 않아요.</p>
+      <p data-i18n="about_p4">ClearCalc Lab은 TrueBridge Group의 웹 도구 브랜드예요. 누가 운영하고 어떤 원칙으로 글을 쓰는지는 <a href="about.html">소개 페이지</a>에 정리해 뒀어요.</p>
       <div class="feat-grid">
         <div class="feat-item">
           <strong data-i18n="f1_t">가입 없이 바로 시작</strong>
@@ -307,7 +343,31 @@
     </div>
   </section>
 
-  <section class="sec" id="faq">
+  <section class="sec" id="principles">
+    <div class="wrap">
+      <h2 data-i18n="pr_title">이렇게 만들고 확인해요</h2>
+      <div class="feat-grid four">
+        <div class="feat-item">
+          <strong data-i18n="pr1_t">기준일과 출처를 밝혀요</strong>
+          <span data-i18n="pr1_d">수수료·요금·환율에는 확인한 날짜와 참고한 공식 자료를 함께 적어요.</span>
+        </div>
+        <div class="feat-item">
+          <strong data-i18n="pr2_t">숫자는 직접 바꿔 볼 수 있어요</strong>
+          <span data-i18n="pr2_d">환율·카드 수수료율·모델 단가를 내 조건으로 고치면 결과가 바로 다시 계산돼요.</span>
+        </div>
+        <div class="feat-item">
+          <strong data-i18n="pr3_t">광고와 결과를 분리해요</strong>
+          <span data-i18n="pr3_d">광고주가 계산 결과나 안내 내용에 관여하지 않고, 카드사·AI 제공사와 제휴 관계가 없어요.</span>
+        </div>
+        <div class="feat-item">
+          <strong data-i18n="pr4_t">틀린 내용은 고쳐요</strong>
+          <span data-i18n="pr4_d">오류 제보를 받으면 확인한 뒤 반영하고, 바뀐 내용은 기준일과 함께 갱신해요.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fog" id="faq">
     <div class="wrap">
       <h2 data-i18n="faq_title">자주 묻는 질문</h2>
       <div class="faq">
@@ -327,6 +387,18 @@
           <summary data-i18n="q4">계산이 이상하거나 페이지에 문제가 있으면 어떻게 하나요?</summary>
           <p data-i18n="a4">hello@koreanlaunchstudio.com으로 알려 주세요. 어떤 계산기에서 어떤 값을 넣었을 때 문제가 있었는지 함께 적어 주시면 확인할게요.</p>
         </details>
+        <details>
+          <summary data-i18n="q5">광고는 왜 보이나요? 계산 결과에 영향을 주나요?</summary>
+          <p data-i18n="a5">사이트 운영 비용을 충당하려고 Google AdSense 광고를 게재해요. 광고는 계산 결과와 무관하게 표시되고, 광고주가 결과나 안내 내용에 영향을 주지 않아요.</p>
+        </details>
+        <details>
+          <summary data-i18n="q6">수수료와 요금은 어떤 기준으로 확인하나요?</summary>
+          <p data-i18n="a6">정부·지자체 안내, 카드사와 결제 서비스 공개 자료, AI 제공사 공식 요금 페이지를 확인해 기준일과 함께 정리해요. 확인한 사실과 추정을 구분하고, 바뀐 내용은 기준일을 갱신해요.</p>
+        </details>
+        <details>
+          <summary data-i18n="q7">휴대폰에서도 쓸 수 있나요?</summary>
+          <p data-i18n="a7">네. 휴대폰과 PC 모두 같은 화면으로 쓸 수 있고, 설치할 앱도 없어요. 브라우저에서 링크만 열면 바로 계산돼요.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -339,6 +411,7 @@
         <strong>ClearCalc Lab · TrueBridge Group</strong>
         <p data-i18n="footer_note">일상의 돈 계산을 위한 무료 웹 계산기</p>
         <p data-i18n="footer_mail">문의: <a href="mailto:hello@koreanlaunchstudio.com">hello@koreanlaunchstudio.com</a></p>
+        <p class="footer-site" data-i18n="footer_site"><a href="guides/">가이드</a> · <a href="about.html">소개</a> · <a href="contact.html">연락처</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></p>
       </div>
       <div class="footer-col">
         <h4>China Pay Calculator</h4>
@@ -359,7 +432,7 @@
         </ul>
       </div>
     </div>
-    <p class="footer-legal">© 2026 ClearCalc Lab. All rights reserved.</p>
+    <p class="footer-legal">© 2026 ClearCalc Lab · TrueBridge Group. All rights reserved. · Updated 2026-12-19</p>
   </div>
 </footer>
 
@@ -367,21 +440,27 @@
 (function () {
   var T = {
     ko: {
-      nav_calc: '계산기', nav_about: '소개', nav_faq: '자주 묻는 질문', nav_contact: '문의',
+      nav_calc: '계산기', nav_guides: '가이드', nav_about: '소개', nav_faq: '자주 묻는 질문', nav_contact: '문의',
       badge: '무료 웹 계산기 모음',
       hero_title: '돈이 오가는 계산,\n헷갈리지 않게.',
       hero_sub: '로그인도 앱 설치도 필요 없어요. 여행·업무에서 자주 마주치는 비용을 브라우저에서 바로 계산해요.',
       live: '운영 중',
       c1_kr: '중국 결제 수수료 계산기',
       c1_desc: '알리페이·위챗페이로 결제할 때, 트래블로그·트래블월렛·일반 카드 중 가장 유리한 카드를 바로 찾아줘요. 200위안 기준 3% 수수료와 적용 환율까지 한 화면에 담았어요.',
-      c1_t1: '200위안 3% 수수료', c1_t2: '환율 반영', c1_t3: '카드별 금액 비교', open1: '계산기 열기 →',
+      c1_t1: '200위안 3% 수수료', c1_t2: '환율 반영', c1_t3: '카드별 금액 비교', open1: '계산기 열기 →', c1_guide: '수수료 가이드',
       c2_kr: 'AI 요금제·API 비용 계산기',
       c2_desc: 'ChatGPT·Claude·Gemini 요금제와 API 비용, 한 달에 얼마가 나갈까요? 요청당 토큰 수와 하루 사용량을 넣으면 모델별 예상 비용이 나란히 나와요.',
-      c2_t1: '주요 모델 요금표', c2_t2: '월 예상 비용', c2_t3: '입력·출력 분리', open2: '계산기 열기 →',
+      c2_t1: '주요 모델 요금표', c2_t2: '월 예상 비용', c2_t3: '입력·출력 분리', open2: '계산기 열기 →', c2_guide: 'Cost examples',
+      guides_title: '가이드',
+      guides_sub: '계산기가 어떤 기준으로 숫자를 내는지, 수수료와 요금 구조가 어떻게 생겼는지 끝까지 읽을 수 있게 정리했어요.',
+      g1_k: '계산기 사용법', g1_t: 'ClearCalc Lab 계산기 사용 가이드', g1_d: '입력칸의 뜻, 결과 화면 읽는 법, 기본값으로 계산한 예시, 결과를 정확하게 만드는 다섯 가지 습관.',
+      g2_k: '수수료 구조', g2_t: '해외 결제 수수료는 왜 세 번 붙을까', g2_d: '환전·국제브랜드·해외서비스·플랫폼 수수료와 DCC를 구분하고, "수수료 0원" 문구를 읽는 법.',
+      guides_all: '가이드 전체 보기 →',
       about_title: 'ClearCalc Lab 소개',
       about_p1: 'ClearCalc Lab은 일상에서 자주 부딪히는 돈 계산을 조금 더 투명하게 만들려고 시작한 무료 웹 계산기예요. 여행지에서 카드 수수료가 얼마나 붙는지, AI 도구를 업무에 쓰면 한 달에 얼마가 나가는지 같은 질문은 검색해도 답이 제각각이라, 직접 계산해 보는 편이 빠를 때가 많아요.',
       about_p2: '그래서 계산기마다 무엇을 어떤 기준으로 계산하는지 화면에 그대로 적어 뒀어요. 환율이나 요금표는 기준일과 출처를 함께 표시하고, 숫자가 바뀌면 그 값도 직접 고쳐서 볼 수 있어요.',
       about_p3: '모든 계산기는 회원가입 없이 무료로 쓸 수 있고, 결과는 서버에 저장하지 않아요. 사이트 운영은 Google AdSense 광고 수익으로 충당해요. 광고가 계산 결과에 영향을 주지는 않아요.',
+      about_p4: 'ClearCalc Lab은 TrueBridge Group의 웹 도구 브랜드예요. 누가 운영하고 어떤 원칙으로 글을 쓰는지는 <a href="about.html">소개 페이지</a>에 정리해 뒀어요.',
       f1_t: '가입 없이 바로 시작', f1_d: '링크만 열면 바로 계산돼요. 계정을 만들 필요가 없어요.',
       f2_t: '휴대폰·PC 모두', f2_d: '여행 중 휴대폰에서도, 작업 중 노트북에서도 같은 화면으로 볼 수 있어요.',
       f3_t: '기준을 직접 수정', f3_d: '환율이나 요금이 달라지면 내 조건에 맞게 값을 바꿔서 확인할 수 있어요.',
@@ -394,26 +473,44 @@
       a3: '각 계산기 화면에 기준일과 참고한 출처를 표시해요. 실제 결제 금액은 카드사 정산 환율과 가맹점 조건에 따라 달라질 수 있으니, 계산 결과는 참고용으로만 봐 주세요.',
       q4: '계산이 이상하거나 페이지에 문제가 있으면 어떻게 하나요?',
       a4: 'hello@koreanlaunchstudio.com으로 알려 주세요. 어떤 계산기에서 어떤 값을 넣었을 때 문제가 있었는지 함께 적어 주시면 확인할게요.',
+      q5: '광고는 왜 보이나요? 계산 결과에 영향을 주나요?',
+      a5: '사이트 운영 비용을 충당하려고 Google AdSense 광고를 게재해요. 광고는 계산 결과와 무관하게 표시되고, 광고주가 결과나 안내 내용에 영향을 주지 않아요.',
+      q6: '수수료와 요금은 어떤 기준으로 확인하나요?',
+      a6: '정부·지자체 안내, 카드사와 결제 서비스 공개 자료, AI 제공사 공식 요금 페이지를 확인해 기준일과 함께 정리해요. 확인한 사실과 추정을 구분하고, 바뀐 내용은 기준일을 갱신해요.',
+      q7: '휴대폰에서도 쓸 수 있나요?',
+      a7: '네. 휴대폰과 PC 모두 같은 화면으로 쓸 수 있고, 설치할 앱도 없어요. 브라우저에서 링크만 열면 바로 계산돼요.',
+      pr_title: '이렇게 만들고 확인해요',
+      pr1_t: '기준일과 출처를 밝혀요', pr1_d: '수수료·요금·환율에는 확인한 날짜와 참고한 공식 자료를 함께 적어요.',
+      pr2_t: '숫자는 직접 바꿔 볼 수 있어요', pr2_d: '환율·카드 수수료율·모델 단가를 내 조건으로 고치면 결과가 바로 다시 계산돼요.',
+      pr3_t: '광고와 결과를 분리해요', pr3_d: '광고주가 계산 결과나 안내 내용에 관여하지 않고, 카드사·AI 제공사와 제휴 관계가 없어요.',
+      pr4_t: '틀린 내용은 고쳐요', pr4_d: '오류 제보를 받으면 확인한 뒤 반영하고, 바뀐 내용은 기준일과 함께 갱신해요.',
+      footer_site: '<a href="guides/">가이드</a> · <a href="about.html">소개</a> · <a href="contact.html">연락처</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a>',
       footer_note: '일상의 돈 계산을 위한 무료 웹 계산기',
       foot_calc: '계산기',
       footer_mail: '문의: <a href="mailto:hello@koreanlaunchstudio.com">hello@koreanlaunchstudio.com</a>'
     },
     en: {
-      nav_calc: 'Calculators', nav_about: 'About', nav_faq: 'FAQ', nav_contact: 'Contact',
+      nav_calc: 'Calculators', nav_guides: 'Guides', nav_about: 'About', nav_faq: 'FAQ', nav_contact: 'Contact',
       badge: 'Free Web Calculators',
       hero_title: 'Money math,\nwithout the guesswork.',
       hero_sub: 'ClearCalc Lab is a small collection of free browser calculators for the costs that come up while travelling and working. No sign-up, no installs.',
       live: 'Live',
       c1_kr: 'China card fee calculator',
       c1_desc: 'Paying with Alipay or WeChat Pay in China? Compare Travelog, Travel Wallet and standard cards to see the fees and the actual total in your currency, including the 3% fee above 200 CNY and the exchange rate used.',
-      c1_t1: '200 CNY / 3% fee', c1_t2: 'Exchange rate included', c1_t3: 'Card-by-card totals', open1: 'Open calculator →',
+      c1_t1: '200 CNY / 3% fee', c1_t2: 'Exchange rate included', c1_t3: 'Card-by-card totals', open1: 'Open calculator →', c1_guide: 'Fee guide (Korean)',
       c2_kr: 'AI plan & API cost calculator',
       c2_desc: 'Estimate what ChatGPT, Claude, Gemini and other AI services cost per month. Enter tokens per request and daily volume to compare expected spending across models and plans.',
-      c2_t1: 'Model price table', c2_t2: 'Monthly estimate', c2_t3: 'Input & output split', open2: 'Open calculator →',
+      c2_t1: 'Model price table', c2_t2: 'Monthly estimate', c2_t3: 'Input & output split', open2: 'Open calculator →', c2_guide: 'Cost examples',
+      guides_title: 'Guides',
+      guides_sub: 'Longer reads on how each calculator works, where the fee and price numbers come from, and how to read the results.',
+      g1_k: 'How to use', g1_t: 'ClearCalc Lab calculator guide (Korean)', g1_d: 'What each field means, how to read the result screen, worked examples with the default values, and five habits that make the estimate more accurate.',
+      g2_k: 'Fee basics', g2_t: 'Why one overseas payment carries three fees (Korean)', g2_d: 'Exchange-rate spread, international brand fee, issuer fee, platform fee and DCC — who charges what, and how to read a "zero fee" claim.',
+      guides_all: 'All guides →',
       about_title: 'About ClearCalc Lab',
       about_p1: 'ClearCalc Lab is a free web calculator brand built to make everyday money math a little more transparent. Questions like how much a card fee adds to a purchase abroad, or what an AI tool really costs per month at work, rarely get one clear answer from a search, so running the numbers yourself is often faster.',
       about_p2: 'Each calculator states what it calculates and on which basis. Exchange rates and price tables are shown with the date and source used, and you can edit those numbers to match your own situation.',
       about_p3: 'Every calculator is free to use without an account, and your inputs are not stored on a server. The site is funded by Google AdSense advertising, which does not affect any calculation result.',
+      about_p4: 'ClearCalc Lab is a web tools brand of TrueBridge Group. The <a href="about.html">About page</a> explains who runs the site and the editorial principles behind the guides.',
       f1_t: 'No sign-up', f1_d: 'Open the link and start calculating. No account needed.',
       f2_t: 'Phone and desktop', f2_d: 'The same clean layout on a phone while travelling or a laptop at work.',
       f3_t: 'Editable assumptions', f3_d: 'Change the rate or price figures to match your own card or plan.',
@@ -426,6 +523,18 @@
       a3: 'Each calculator shows the date and source of the figures it uses. Your actual charge can differ with your card issuer\u2019s settlement rate and the merchant\u2019s terms, so treat the result as a reference.',
       q4: 'How do I report a wrong result or a broken page?',
       a4: 'Email hello@koreanlaunchstudio.com with the calculator, the values you entered and what looked wrong, and we will look into it.',
+      q5: 'Why are there ads? Do they affect the results?',
+      a5: 'Google AdSense ads cover the cost of running the site. They are shown independently of any calculation, and no advertiser can influence a result or the guidance on these pages.',
+      q6: 'How are the fees and prices checked?',
+      a6: 'We check government and city guides, card issuer and payment service publications, and the AI providers\u2019 official pricing pages, then record the date checked. Verified facts and estimates are kept separate, and changed figures are updated with a new date.',
+      q7: 'Does it work on a phone?',
+      a7: 'Yes. The same screens work on a phone and a desktop, with nothing to install — open the link in a browser and calculate.',
+      pr_title: 'How we build and check',
+      pr1_t: 'Dates and sources up front', pr1_d: 'Fees, prices and rates are shown with the date checked and the official sources used.',
+      pr2_t: 'Every number is editable', pr2_d: 'Change the exchange rate, card fee or model price to your own terms and the result updates instantly.',
+      pr3_t: 'Ads stay out of the results', pr3_d: 'Advertisers have no say in a calculation or a guide, and the site has no affiliate deals with card issuers or AI providers.',
+      pr4_t: 'Corrections are welcome', pr4_d: 'Reported errors are checked and fixed, and every change updates the date on the page.',
+      footer_site: '<a href="guides/">Guides</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>',
       footer_note: 'Free web calculators for everyday money math',
       foot_calc: 'Calculator',
       footer_mail: 'Contact: <a href="mailto:hello@koreanlaunchstudio.com">hello@koreanlaunchstudio.com</a>'
@@ -442,7 +551,7 @@
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       var v = T[lang][el.dataset.i18n];
       if (v == null) return;
-      if (el.dataset.i18n === 'footer_mail') { el.innerHTML = v; return; }
+      if (el.dataset.i18n === 'footer_mail' || el.dataset.i18n === 'footer_site' || el.dataset.i18n === 'about_p4') { el.innerHTML = v; return; }
       if (v.indexOf('\n') !== -1) { el.innerHTML = v.replace(/\n/g, '<br>'); return; }
       el.textContent = v;
     });

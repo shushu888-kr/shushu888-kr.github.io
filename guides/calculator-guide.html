@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6120042257660933" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClearCalc Lab 계산기 사용 가이드 — 중국 결제 수수료·AI 비용 계산기 활용법 | ClearCalc Lab</title>
+<meta name="description" content="ClearCalc Lab의 두 계산기를 실전에서 어떻게 쓰는지 정리했어요. 입력칸의 뜻, 결과 읽는 법, 기본값으로 계산한 예시, 정확도를 높이는 다섯 가지 습관까지.">
+<link rel="canonical" href="https://shushu888-kr.github.io/guides/calculator-guide.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M10 10h12M10 16h12M10 22h6' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ClearCalc Lab">
+<meta property="og:url" content="https://shushu888-kr.github.io/guides/calculator-guide.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="ClearCalc Lab 계산기 사용 가이드">
+<meta property="og:description" content="두 계산기의 입력칸 뜻, 결과 읽는 법, 예시 계산, 정확도를 높이는 습관.">
+<style>
+  :root { --ink:#0f172a; --mute:#64748b; --bg:#ffffff; --fog:#f8fafc; --hair:#e2e8f0; --ind:#4f46e5; --sky:#2563eb; --ind-soft:#eef2ff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Segoe UI",sans-serif; color:var(--ink); background:var(--bg); line-height:1.75; -webkit-font-smoothing:antialiased; word-break:keep-all; }
+  a { color:var(--ind); text-decoration:none; }
+  a:hover { text-decoration:underline; text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--ind); outline-offset:3px; border-radius:6px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--hair); }
+  .header-inner { min-height:62px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--ink); }
+  .brand:hover { text-decoration:none; }
+  .brand-mark { width:30px; height:30px; border-radius:9px; background:linear-gradient(135deg,var(--ind),var(--sky)); color:#fff; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+  .nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; color:var(--mute); }
+  .nav a { color:var(--mute); }
+  .nav a:hover { color:var(--ink); text-decoration:none; }
+  main { padding:36px 0 56px; }
+  .doc { background:#fff; border:1px solid var(--hair); border-radius:20px; padding:32px 28px; }
+  .eyebrow { font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--ind); margin-bottom:8px; }
+  h1 { font-size:29px; line-height:1.3; letter-spacing:-0.03em; font-weight:800; }
+  .lede { margin-top:12px; font-size:15.5px; color:var(--mute); }
+  .meta { font-size:12.5px; color:#94a3b8; margin-top:10px; }
+  h2 { font-size:19px; margin:32px 0 8px; letter-spacing:-0.02em; font-weight:700; scroll-margin-top:16px; }
+  h3 { font-size:15.5px; margin:22px 0 6px; font-weight:700; }
+  p, li { font-size:14.5px; color:#475569; }
+  p { margin:0 0 11px; }
+  ul, ol { margin:0 0 12px; padding-left:20px; }
+  li { margin:6px 0; }
+  b, strong { color:var(--ink); font-weight:700; }
+  .toc { background:var(--fog); border:1px solid var(--hair); border-radius:16px; padding:16px 20px; margin:18px 0 4px; font-size:14px; }
+  .toc b { display:block; margin-bottom:4px; }
+  .toc ol { margin:0; padding-left:18px; }
+  .toc li { margin:3px 0; font-size:14px; }
+  .toc a { color:var(--ink); text-decoration:none; }
+  .toc a:hover { color:var(--ind); text-decoration:underline; }
+  .twrap { overflow-x:auto; margin:12px 0 16px; }
+  table { width:100%; border-collapse:collapse; font-size:13.8px; min-width:520px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--hair); text-align:left; vertical-align:top; }
+  th { color:var(--ink); font-weight:700; background:var(--fog); white-space:nowrap; }
+  td { color:#475569; font-variant-numeric:tabular-nums; }
+  td b { color:var(--ink); }
+  .callout { border-left:3px solid var(--ind); background:var(--ind-soft); padding:13px 17px; border-radius:0 12px 12px 0; margin:14px 0; }
+  .callout p { margin:4px 0; font-size:13.8px; color:var(--ink); }
+  .faq details { border-top:1px solid var(--hair); padding:13px 0; }
+  .faq details:last-of-type { border-bottom:1px solid var(--hair); }
+  .faq summary { cursor:pointer; font-weight:700; font-size:14.5px; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; color:var(--mute); font-weight:400; margin-left:auto; }
+  .faq details[open] summary::after { content:"−"; }
+  .faq details p { margin:9px 0 0; font-size:14px; color:var(--mute); }
+  .next { border-top:1px solid var(--hair); margin-top:26px; padding-top:16px; }
+  .next ul { padding-left:18px; }
+  .author { border-top:1px solid var(--hair); margin-top:22px; padding-top:14px; font-size:12.8px; color:var(--mute); }
+  .updated { margin-top:8px; font-size:12px; color:#94a3b8; }
+  @media (max-width:520px) { .doc { padding:24px 20px; } h1 { font-size:25px; } }
+  footer { border-top:1px solid var(--hair); padding:26px 0 38px; font-size:13px; color:var(--mute); }
+  .fnav { display:flex; gap:8px 16px; flex-wrap:wrap; justify-content:center; margin-bottom:10px; }
+  .fnav a { color:var(--mute); }
+  .fnav a:hover { color:var(--ind); }
+  .footer-legal { text-align:center; font-size:12px; color:#94a3b8; }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"ClearCalc Lab 계산기 사용 가이드 — 중국 결제 수수료·AI 비용 계산기 활용법","description":"ClearCalc Lab의 두 계산기 입력칸과 결과 읽는 법, 기본값 예시, 정확도를 높이는 습관을 정리한 가이드.","datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"ko","mainEntityOfPage":"https://shushu888-kr.github.io/guides/calculator-guide.html","author":{"@type":"Organization","name":"ClearCalc Lab","url":"https://shushu888-kr.github.io/"},"publisher":{"@type":"Organization","name":"ClearCalc Lab","url":"https://shushu888-kr.github.io/"}}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <a href="../" class="brand" aria-label="ClearCalc Lab 홈">
+      <span class="brand-mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5h12M6 12h12M6 19h7"/></svg></span>
+      <span>ClearCalc Lab</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#calculators">계산기</a>
+      <a href="./">가이드</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article class="doc">
+      <p class="eyebrow">Guide</p>
+      <h1>ClearCalc Lab 계산기 사용 가이드</h1>
+      <p class="lede">두 계산기의 입력칸이 무슨 뜻인지, 결과 화면을 어떻게 읽으면 되는지, 기본값으로 계산하면 어떤 숫자가 나오는지 예시와 함께 정리했어요.</p>
+      <p class="meta">ClearCalc Lab 편집팀 · 기준일 2026년 12월 19일 · 읽는 시간 약 7분</p>
+
+      <nav class="toc" aria-label="목차">
+        <b>이 글의 목차</b>
+        <ol>
+          <li><a href="#two">두 계산기 한눈에 보기</a></li>
+          <li><a href="#china">중국 결제 수수료 계산기 사용법</a></li>
+          <li><a href="#ai">AI 비용 계산기 사용법</a></li>
+          <li><a href="#accurate">결과를 정확하게 만드는 다섯 가지 습관</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="two">1. 두 계산기 한눈에 보기</h2>
+      <div class="twrap">
+        <table>
+          <thead><tr><th>계산기</th><th>무엇을 계산하나</th><th>입력하는 값</th><th>언제 쓰나</th></tr></thead>
+          <tbody>
+            <tr><td><b>China Pay Calculator</b><br>중국 결제 수수료 계산기</td><td>알리페이·위챗페이로 결제할 때 카드별 실제 원화 결제액</td><td>위안 금액, 적용 환율, 일반 카드 해외수수료율</td><td>중국 여행·유학 중 결제 전, 카드 한 장을 고를 때</td></tr>
+            <tr><td><b>AI Cost Calculator</b><br>AI 요금제·API 비용 계산기</td><td>AI API의 요청당·하루·월 예상 비용 비교</td><td>요청당 입력·출력 토큰, 하루 요청 수, 모델 단가</td><td>앱·업무에 AI를 붙이기 전에 월 비용을 가늠할 때</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>두 계산기 모두 회원가입 없이 무료고, 입력값은 서버로 전송되지 않아요. 계산은 브라우저 안에서만 이루어져요.</p>
+
+      <h2 id="china">2. 중국 결제 수수료 계산기 사용법</h2>
+      <p>계산기 주소는 <a href="../China-pay-calculator/">shushu888-kr.github.io/China-pay-calculator/</a>예요.</p>
+
+      <h3>입력칸 세 개의 뜻</h3>
+      <ul>
+        <li><b>결제 금액(CNY)</b> — 결제하려는 위안화 금액이에요. 기본값은 350위안이에요.</li>
+        <li><b>적용 환율(1 CNY = ?원)</b> — 위안 1위안이 원화로 얼마인지예요. 페이지를 열면 공개 환율 API에서 값을 자동으로 불러오고, 기준일을 옆에 표시해요. 불러오지 못하면 기본값 193원을 넣고 직접 수정하라고 안내해요. 내 카드의 결제 환율을 알고 있다면 그 값을 넣는 게 더 정확해요.</li>
+        <li><b>일반 카드 해외수수료율(%)</b> — 일반 신용·체크카드에 붙는 국제브랜드 수수료와 해외서비스 수수료를 합친 비율이에요. 기본값 1.25%는 예시이고, 내 카드의 실제 비율로 바꿔 넣으면 돼요.</li>
+      </ul>
+
+      <h3>결과 화면 읽는 법</h3>
+      <p>결과는 카드 세 가지로 나와요. <b>하나 트래블로그(유니온페이)</b>, <b>트래블월렛 / 트래블카드</b>, <b>일반 한국 카드</b>예요. 카드마다 세 줄의 숫자가 보여요.</p>
+      <ul>
+        <li><b>원금</b> — 위안 금액 × 환율</li>
+        <li><b>알리페이 3%</b> — 결제 금액이 한 건 200위안을 넘을 때만 붙는 플랫폼 수수료(결제액 전체의 3%)</li>
+        <li><b>카드 수수료</b> — 일반 카드에만 붙는 해외 이용 수수료</li>
+      </ul>
+      <p>총액이 가장 낮은 카드에는 <b>"가장 저렴"</b> 표시가 붙고, 나머지 카드에는 그 카드보다 얼마가 더 나가는지 <b>"+○○원 더 나가요"</b>로 표시돼요. 200위안을 넘는 금액을 넣으면 아래에 분할 결제 팁이 나타나요.</p>
+
+      <h3>기본값 그대로 계산하면</h3>
+      <p>결제 금액 350위안, 환율 193원, 일반 카드 수수료율 1.25%로 계산한 결과예요.</p>
+      <div class="twrap">
+        <table>
+          <thead><tr><th>카드</th><th>원금</th><th>알리페이 3%</th><th>카드 수수료</th><th>합계</th></tr></thead>
+          <tbody>
+            <tr><td>하나 트래블로그 (유니온페이)</td><td>67,550원</td><td>0원</td><td>0원</td><td><b>67,550원</b></td></tr>
+            <tr><td>트래블월렛 / 트래블카드</td><td>67,550원</td><td>2,027원</td><td>0원</td><td>69,577원</td></tr>
+            <tr><td>일반 한국 카드</td><td>67,550원</td><td>2,027원</td><td>870원</td><td>70,446원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>350위안을 2회로 나눠 175위안씩 결제하면(1회 200위안 이하) 3%가 붙지 않아요. 그때 트래블월렛은 2,027원, 일반 카드는 2,052원을 아낄 수 있어요. 다만 가맹점이 분할 결제를 받아 줄 때만 가능해요.</p>
+      <div class="callout">
+        <p><b>주의해서 볼 부분:</b> 트래블로그의 3% 면제는 카드사·유니온페이 프로모션이에요. 2026년 12월 19일 기준 2026년 12월 31일까지로 안내돼 있고, 연장되지 않으면 트래블로그도 다른 비자·마스터 카드처럼 3%가 붙어 트래블월렛과 같은 금액이 돼요. 결제 전 카드사 공지와 결제 화면을 확인하세요.</p>
+      </div>
+
+      <h2 id="ai">3. AI 비용 계산기 사용법</h2>
+      <p>계산기 주소는 <a href="../ai-cost-calculator/">shushu888-kr.github.io/ai-cost-calculator/</a>이고, 화면은 영어로 되어 있어요. 입력하는 값이 숫자뿐이라 어렵지 않아요.</p>
+
+      <h3>입력칸의 뜻</h3>
+      <ul>
+        <li><b>Input tokens per request</b> — 요청 한 번에 모델이 읽는 토큰 수(질문, 시스템 지시문, 참고 자료 등)</li>
+        <li><b>Output tokens per request</b> — 요청 한 번에 모델이 쓰는 답변 토큰 수</li>
+        <li><b>Requests per day</b> — 하루에 보낼 요청 수. 옆의 슬라이더로도 조절할 수 있어요.</li>
+        <li><b>I'm entering words, not tokens (≈1.33 tokens per word)</b> — 켜면 단어 수로 입력할 수 있어요. 영어 기준 1단어 ≈ 1.33토큰 환산이에요. 한국어·중국어·코드는 단어당 토큰이 더 많아서 이 환산은 영어에만 맞아요.</li>
+        <li><b>Pricing per 1M tokens (USD)</b> — 모델별 입력·출력 단가(100만 토큰당 달러)예요. 모든 칸을 직접 고칠 수 있고, <b>Reset to defaults</b>를 누르면 기본값으로 돌아가요.</li>
+      </ul>
+
+      <h3>결과 화면 읽는 법</h3>
+      <p>결과는 가장 싼 모델부터 비싼 순서로 줄을 서요. 맨 위 요약에는 <b>Lowest(가장 저렴한 모델과 월 비용)</b>와 <b>Savings vs 가장 비싼 모델(월 절감액과 비율)</b>이 나와요. 카드마다 월 비용과 하루 비용을 막대로 비교할 수 있고, <b>Copy summary</b>를 누르면 결과를 표로 복사해요.</p>
+
+      <h3>기본값 그대로 계산하면</h3>
+      <p>입력 토큰 1,000, 출력 토큰 500, 하루 100요청(한 달 3,000요청, 30일 기준)으로 계산한 결과예요.</p>
+      <div class="twrap">
+        <table>
+          <thead><tr><th>모델</th><th>입력 단가 / 출력 단가 (1M 토큰)</th><th>요청당</th><th>하루</th><th>한 달</th></tr></thead>
+          <tbody>
+            <tr><td>GPT-4o-mini</td><td>$0.15 / $0.60</td><td>$0.00045</td><td>$0.045</td><td><b>$1.35</b></td></tr>
+            <tr><td>DeepSeek V3</td><td>$0.27 / $1.10</td><td>$0.00082</td><td>$0.082</td><td>$2.46</td></tr>
+            <tr><td>Gemini 2.5 Flash</td><td>$0.30 / $2.50</td><td>$0.00155</td><td>$0.155</td><td>$4.65</td></tr>
+            <tr><td>Claude Haiku</td><td>$1.00 / $5.00</td><td>$0.0035</td><td>$0.35</td><td>$10.50</td></tr>
+            <tr><td>Gemini 2.5 Pro</td><td>$1.25 / $10.00</td><td>$0.00625</td><td>$0.625</td><td>$18.75</td></tr>
+            <tr><td>GPT-4o</td><td>$2.50 / $10.00</td><td>$0.0075</td><td>$0.75</td><td>$22.50</td></tr>
+            <tr><td>Claude Sonnet</td><td>$3.00 / $15.00</td><td>$0.0105</td><td>$1.05</td><td>$31.50</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>같은 사용량에서 가장 싼 모델과 가장 비싼 모델의 차이는 한 달 $30.15예요. 계산 공식은 <b>(입력 토큰 ÷ 100만 × 입력 단가) + (출력 토큰 ÷ 100만 × 출력 단가)</b>로 요청당 비용을 구하고, 하루 요청 수와 30일을 곱해요.</p>
+
+      <h2 id="accurate">4. 결과를 정확하게 만드는 다섯 가지 습관</h2>
+      <ol>
+        <li><b>환율은 내 카드 기준으로 바꿔 보세요.</b> 계산기가 불러오는 환율은 시장 참고 환율에 가까워요. 실제 카드 청구는 내 카드의 결제 환율로 이루어지니, 카드사 앱에서 본 환율을 넣으면 더 가까워져요.</li>
+        <li><b>토큰은 실측하세요.</b> AI API는 응답에 실제 사용한 입력·출력 토큰 수를 함께 돌려줘요. 하루치만 기록해 평균을 내면 추정보다 훨씬 정확해요.</li>
+        <li><b>프로모션 기간을 확인하세요.</b> 카드사 3% 면제나 무료 환전 통화는 기간이 정해진 혜택이에요. 기준일과 종료일을 확인하고, 끝났을 때의 숫자도 한 번 계산해 보세요.</li>
+        <li><b>요금표는 최신 공식 페이지로 고치세요.</b> AI 단가는 자주 바뀌고, 카드 수수료율도 상품마다 달라요. 기본값은 시작점일 뿐이에요.</li>
+        <li><b>결과가 빼놓은 것을 기억하세요.</b> 중국 결제 계산기는 ATM 인출 수수료·가맹점 자체 수수료·포인트 적립·DCC를 반영하지 않고, AI 계산기는 대화 이력 재전송, 추론 토큰, 캐싱·배치 할인을 반영하지 않아요.</li>
+      </ol>
+
+      <h2 id="faq">5. 자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>입력한 값이 어디에 저장되나요?</summary>
+          <p>어디에도 저장되지 않아요. 계산은 브라우저 안에서만 이루어지고 서버로 보내지 않아요. 브라우저를 닫으면 입력값은 남지 않아요.</p>
+        </details>
+        <details>
+          <summary>환율이 자동으로 불러와지지 않으면 어떻게 하나요?</summary>
+          <p>계산기가 기본값 193원을 넣고 "직접 수정해 주세요"라고 안내해요. 환율 칸에 원하는 값을 넣으면 그 값으로 바로 다시 계산해요.</p>
+        </details>
+        <details>
+          <summary>AI 계산기는 한국어로 볼 수 없나요?</summary>
+          <p>API 비용 계산기 화면은 영어로 되어 있고, 한국어 요금제·용도별 추천은 <a href="../ai-cost-calculator/plans.html">AI 요금제 비교 페이지</a>에서 볼 수 있어요. 계산기 입력칸은 숫자만 넣으면 되니 영어가 익숙하지 않아도 쓸 수 있어요.</p>
+        </details>
+        <details>
+          <summary>계산 결과를 복사해 보고서에 쓸 수 있나요?</summary>
+          <p>네. AI 계산기의 Copy summary 버튼으로 결과 표를 복사할 수 있어요. 결과는 참고용 추정치라는 점을 함께 적어 주세요.</p>
+        </details>
+        <details>
+          <summary>요금표에 없는 모델을 추가할 수 있나요?</summary>
+          <p>지금 화면에는 기본 7개 모델의 단가만 수정할 수 있고 새 모델 행을 추가하는 기능은 없어요. 비슷한 가격대의 모델 칸에 내가 알고 있는 단가를 넣어 계산해 볼 수는 있어요.</p>
+        </details>
+      </div>
+
+      <div class="next">
+        <b>이어서 읽으면 좋은 글</b>
+        <ul>
+          <li><a href="payment-fee-basics.html">해외 결제 수수료는 왜 세 번 붙을까 — 환전·국제브랜드·해외서비스·DCC 구분법</a></li>
+          <li><a href="../China-pay-calculator/alipay-wechat-fee-guide.html">알리페이·위챗페이 수수료 완전 정리 — 200위안·3% 규칙과 한도</a></li>
+          <li><a href="../ai-cost-calculator/cost-examples.html">What an AI feature costs: four worked examples (English)</a></li>
+          <li><a href="./">가이드 전체 보기</a></li>
+        </ul>
+      </div>
+
+      <p class="author">이 글은 ClearCalc Lab 편집팀이 작성하고 2026년 12월 19일에 마지막으로 확인했어요. 계산 예시는 각 계산기의 기본값을 그대로 쓴 것이며, 실제 금액은 카드사·제공사 안내에 따라 달라질 수 있어요.</p>
+      <p class="updated">최종 정리: 2026년 12월 19일</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="fnav" aria-label="사이트 안내">
+      <a href="../">홈</a><a href="./">가이드</a><a href="../about.html">소개</a><a href="../contact.html">연락처</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a>
+    </nav>
+    <p class="footer-legal">© 2026 ClearCalc Lab · TrueBridge Group · 문의: <a href="mailto:hello@koreanlaunchstudio.com">hello@koreanlaunchstudio.com</a></p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6120042257660933" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>해외 결제 수수료는 왜 세 번 붙을까 — 환전·국제브랜드·해외서비스·DCC 구분법 | ClearCalc Lab</title>
+<meta name="description" content="해외에서 카드로 결제할 때 붙는 환전 수수료, 국제브랜드 수수료, 해외서비스 수수료, 가맹점·플랫폼 수수료, 원화 결제(DCC)를 구분해서 설명하고 '수수료 0원' 문구를 읽는 법을 정리했어요.">
+<link rel="canonical" href="https://shushu888-kr.github.io/guides/payment-fee-basics.html">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%234f46e5'/%3E%3Cpath d='M10 10h12M10 16h12M10 22h6' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ClearCalc Lab">
+<meta property="og:url" content="https://shushu888-kr.github.io/guides/payment-fee-basics.html">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="해외 결제 수수료는 왜 세 번 붙을까">
+<meta property="og:description" content="환전·국제브랜드·해외서비스·플랫폼 수수료와 DCC를 구분하고 '수수료 0원' 문구를 읽는 법.">
+<style>
+  :root { --ink:#0f172a; --mute:#64748b; --bg:#ffffff; --fog:#f8fafc; --hair:#e2e8f0; --ind:#4f46e5; --sky:#2563eb; --ind-soft:#eef2ff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Segoe UI",sans-serif; color:var(--ink); background:var(--bg); line-height:1.75; -webkit-font-smoothing:antialiased; word-break:keep-all; }
+  a { color:var(--ind); text-decoration:none; }
+  a:hover { text-decoration:underline; text-underline-offset:3px; }
+  a:focus-visible { outline:2px solid var(--ind); outline-offset:3px; border-radius:6px; }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+  header { position:sticky; top:0; z-index:20; background:rgba(255,255,255,0.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--hair); }
+  .header-inner { min-height:62px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; letter-spacing:-0.02em; color:var(--ink); }
+  .brand:hover { text-decoration:none; }
+  .brand-mark { width:30px; height:30px; border-radius:9px; background:linear-gradient(135deg,var(--ind),var(--sky)); color:#fff; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+  .nav { display:flex; flex-wrap:wrap; gap:6px 18px; font-size:13.5px; color:var(--mute); }
+  .nav a { color:var(--mute); }
+  .nav a:hover { color:var(--ink); text-decoration:none; }
+  main { padding:36px 0 56px; }
+  .doc { background:#fff; border:1px solid var(--hair); border-radius:20px; padding:32px 28px; }
+  .eyebrow { font-size:12px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--ind); margin-bottom:8px; }
+  h1 { font-size:29px; line-height:1.3; letter-spacing:-0.03em; font-weight:800; }
+  .lede { margin-top:12px; font-size:15.5px; color:var(--mute); }
+  .meta { font-size:12.5px; color:#94a3b8; margin-top:10px; }
+  h2 { font-size:19px; margin:32px 0 8px; letter-spacing:-0.02em; font-weight:700; scroll-margin-top:16px; }
+  h3 { font-size:15.5px; margin:22px 0 6px; font-weight:700; }
+  p, li { font-size:14.5px; color:#475569; }
+  p { margin:0 0 11px; }
+  ul, ol { margin:0 0 12px; padding-left:20px; }
+  li { margin:6px 0; }
+  b, strong { color:var(--ink); font-weight:700; }
+  .toc { background:var(--fog); border:1px solid var(--hair); border-radius:16px; padding:16px 20px; margin:18px 0 4px; font-size:14px; }
+  .toc b { display:block; margin-bottom:4px; }
+  .toc ol { margin:0; padding-left:18px; }
+  .toc li { margin:3px 0; font-size:14px; }
+  .toc a { color:var(--ink); text-decoration:none; }
+  .toc a:hover { color:var(--ind); text-decoration:underline; }
+  .twrap { overflow-x:auto; margin:12px 0 16px; }
+  table { width:100%; border-collapse:collapse; font-size:13.8px; min-width:560px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--hair); text-align:left; vertical-align:top; }
+  th { color:var(--ink); font-weight:700; background:var(--fog); white-space:nowrap; }
+  td { color:#475569; font-variant-numeric:tabular-nums; }
+  td b { color:var(--ink); }
+  .callout { border-left:3px solid var(--ind); background:var(--ind-soft); padding:13px 17px; border-radius:0 12px 12px 0; margin:14px 0; }
+  .callout p { margin:4px 0; font-size:13.8px; color:var(--ink); }
+  .faq details { border-top:1px solid var(--hair); padding:13px 0; }
+  .faq details:last-of-type { border-bottom:1px solid var(--hair); }
+  .faq summary { cursor:pointer; font-weight:700; font-size:14.5px; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; color:var(--mute); font-weight:400; margin-left:auto; }
+  .faq details[open] summary::after { content:"−"; }
+  .faq details p { margin:9px 0 0; font-size:14px; color:var(--mute); }
+  .next { border-top:1px solid var(--hair); margin-top:26px; padding-top:16px; }
+  .next ul { padding-left:18px; }
+  .sources { font-size:12.8px; color:var(--mute); margin:8px 0 0; padding-left:18px; }
+  .sources li { margin:5px 0; font-size:12.8px; }
+  .author { border-top:1px solid var(--hair); margin-top:22px; padding-top:14px; font-size:12.8px; color:var(--mute); }
+  .updated { margin-top:8px; font-size:12px; color:#94a3b8; }
+  @media (max-width:520px) { .doc { padding:24px 20px; } h1 { font-size:25px; } }
+  footer { border-top:1px solid var(--hair); padding:26px 0 38px; font-size:13px; color:var(--mute); }
+  .fnav { display:flex; gap:8px 16px; flex-wrap:wrap; justify-content:center; margin-bottom:10px; }
+  .fnav a { color:var(--mute); }
+  .fnav a:hover { color:var(--ind); }
+  .footer-legal { text-align:center; font-size:12px; color:#94a3b8; }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"해외 결제 수수료는 왜 세 번 붙을까 — 환전·국제브랜드·해외서비스·DCC 구분법","description":"해외 카드 결제에 붙는 여러 수수료를 구분하고 '수수료 0원' 문구를 읽는 법을 정리한 가이드.","datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"ko","mainEntityOfPage":"https://shushu888-kr.github.io/guides/payment-fee-basics.html","author":{"@type":"Organization","name":"ClearCalc Lab","url":"https://shushu888-kr.github.io/"},"publisher":{"@type":"Organization","name":"ClearCalc Lab","url":"https://shushu888-kr.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"해외 결제 수수료 0원 카드는 정말 공짜인가요?","acceptedAnswer":{"@type":"Answer","text":"카드사가 받는 국제브랜드 수수료와 해외서비스 수수료, 환전 수수료를 면제한다는 뜻이에요. 가맹점이나 결제 플랫폼이 따로 받는 수수료(예: 알리페이·위챗페이 200위안 초과 3%), 현지 ATM 운영사 수수료, 원화 결제(DCC) 선택에 따른 비용은 별도예요."}},
+{"@type":"Question","name":"원화 결제(DCC)를 고르면 얼마나 더 나가나요?","acceptedAnswer":{"@type":"Answer","text":"금융감독원 안내를 바탕으로 한 보도에서는 해외에서 원화로 결제할 때 약 3~8%가 더 붙을 수 있다고 설명해요. 금액이 크면 차이도 커지니, 결제 화면에서 통화를 고를 수 있다면 현지 통화를 선택하고 카드사 앱에서 해외원화결제 차단을 켜 두는 편이 안전해요."}},
+{"@type":"Question","name":"환율 우대 100%는 무슨 뜻인가요?","acceptedAnswer":{"@type":"Answer","text":"원화를 외화로 바꿀 때 적용되는 환율 스프레드(수수료)를 빼준다는 뜻이에요. 다만 살 때만 우대하는지 팔 때도 우대하는지, 무료 통화가 몇 종인지, 이벤트 기간이 있는지는 카드마다 달라요."}},
+{"@type":"Question","name":"해외 ATM에서 '수수료 무료'인데 왜 돈이 빠져나가나요?","acceptedAnswer":{"@type":"Answer","text":"카드사가 받는 인출 수수료는 면제돼도 현지 ATM 운영사가 따로 받는 기기 수수료는 붙을 수 있어요. 또 월 무료 횟수나 금액 한도를 넘으면 초과분에 수수료가 붙어요."}}
+]}
+</script>
+</head>
+<body>
+<header>
+  <div class="wrap header-inner">
+    <a href="../" class="brand" aria-label="ClearCalc Lab 홈">
+      <span class="brand-mark" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 5h12M6 12h12M6 19h7"/></svg></span>
+      <span>ClearCalc Lab</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="../#calculators">계산기</a>
+      <a href="./">가이드</a>
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <article class="doc">
+      <p class="eyebrow">Guide</p>
+      <h1>해외 결제 수수료는 왜 세 번 붙을까</h1>
+      <p class="lede">해외에서 카드로 결제하면 원금 말고도 여러 가지 비용이 붙어요. 환전 수수료, 국제브랜드 수수료, 해외서비스 수수료, 가맹점·플랫폼 수수료, 그리고 원화 결제(DCC). 각각 누가 받는 돈인지 구분하면 "수수료 0원"이라는 문구도 정확히 읽을 수 있어요.</p>
+      <p class="meta">ClearCalc Lab 편집팀 · 기준일 2026년 12월 19일 · 읽는 시간 약 8분</p>
+
+      <nav class="toc" aria-label="목차">
+        <b>이 글의 목차</b>
+        <ol>
+          <li><a href="#five">결제 한 번에 붙는 다섯 가지 비용</a></li>
+          <li><a href="#zero">"수수료 0원" 문구를 읽는 법</a></li>
+          <li><a href="#example">같은 13만 원 결제로 보는 차이</a></li>
+          <li><a href="#dcc">DCC 함정과 막는 법</a></li>
+          <li><a href="#formula">수수료를 계산하는 순서</a></li>
+          <li><a href="#faq">자주 묻는 질문</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="five">1. 결제 한 번에 붙는 다섯 가지 비용</h2>
+      <div class="twrap">
+        <table>
+          <thead><tr><th>비용</th><th>대략적인 수준</th><th>누가 받나</th><th>면제·회피 방법</th></tr></thead>
+          <tbody>
+            <tr><td><b>환전 수수료</b><br>(환율 스프레드)</td><td>통화·카드에 따라 다름</td><td>카드 발급사</td><td>트래블 카드·외화통장의 환율 우대</td></tr>
+            <tr><td><b>국제브랜드 수수료</b></td><td>비자·마스터 약 1% 안팎<br>(유니온페이는 더 낮은 경우가 많음)</td><td>카드 브랜드(네트워크)</td><td>일부 카드에서 면제</td></tr>
+            <tr><td><b>해외서비스 수수료</b></td><td>보통 0.2~0.3% 안팎</td><td>카드사</td><td>트래블 카드 등에서 면제</td></tr>
+            <tr><td><b>가맹점·플랫폼 수수료</b></td><td>예: 알리페이·위챗페이 200위안 초과 시 결제액 3%</td><td>결제 플랫폼·가맹점</td><td>플랫폼 프로모션, 분할 결제, 카드 실물 결제</td></tr>
+            <tr><td><b>원화 결제(DCC)</b></td><td>약 3~8% 추가</td><td>가맹점·DCC 사업자</td><td>현지 통화로 결제, DCC 차단 설정</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>보통 일반 신용·체크카드의 해외 이용 수수료는 <b>국제브랜드 수수료 + 해외서비스 수수료</b>를 합쳐 1.2~1.5% 안팎이에요. 예를 들어 KB국민카드는 비자 1.0~1.1%, 마스터 1.0%, 유니온페이 0.6~0.8%에 해외서비스 0.25%를 더한다고 안내해요. 여기에 결제 플랫폼이 따로 받는 수수료가 있으면 그만큼 더해져요.</p>
+      <p>이 다섯 가지는 서로 다른 사람이 받는 돈이라, 하나가 면제돼도 다른 것이 함께 없어지지는 않아요. 카드사가 수수료를 면제해도 알리페이 3%는 남을 수 있고, 알리페이 3%가 면제돼도 DCC를 고르면 3~8%가 붙어요.</p>
+
+      <h2 id="zero">2. "수수료 0원" 문구를 읽는 법</h2>
+      <ul>
+        <li><b>"환율 우대 100%"</b> — 원화를 외화로 바꿀 때의 환율 스프레드를 빼준다는 뜻이에요. 살 때만 우대하는지 팔 때(남은 외화를 원화로 되돌릴 때)도 우대하는지, 무료 통화가 몇 종인지, 기간 제한이 있는지를 봐야 해요.</li>
+        <li><b>"해외 결제 수수료 0%"</b> — 보통 국제브랜드 수수료와 카드사 해외서비스 수수료를 면제한다는 뜻이에요. 결제 플랫폼 수수료(예: 알리페이 3%)는 별도예요.</li>
+        <li><b>"해외 ATM 수수료 무료"</b> — 카드사가 받는 인출 수수료가 면제된다는 뜻이에요. 현지 ATM 운영사가 따로 받는 기기 수수료는 붙을 수 있고, 월 무료 횟수·금액 한도를 넘으면 초과 수수료가 붙어요.</li>
+        <li><b>"캐시백·포인트 적립"</b> — 처음부터 면제되는 것과 나중에 포인트로 돌려받는 것은 달라요. 포인트로 돌려받는 카드는 수수료가 먼저 부과되고, 적립 조건이나 제외 거래가 있을 수 있어요.</li>
+      </ul>
+      <div class="callout">
+        <p><b>확인 순서:</b> ① 어떤 비용을 면제하는지 → ② 조건(기간·한도·통화·결제 방식) → ③ 면제가 끝나면 얼마인지. 이 세 가지를 보면 광고 문구에 속하지 않아요.</p>
+      </div>
+
+      <h2 id="example">3. 같은 13만 원 결제로 보는 차이</h2>
+      <p>해외에서 100달러를 결제한다고 가정해요. 환율을 1달러 = 1,300원으로 잡으면 원금은 130,000원이에요.</p>
+      <div class="twrap">
+        <table>
+          <thead><tr><th>결제 방식</th><th>붙는 비용</th><th>총액</th><th>원금 대비</th></tr></thead>
+          <tbody>
+            <tr><td>환전·해외 수수료가 면제되는 충전식 카드</td><td>없음(충전 시점 환율 기준)</td><td><b>130,000원</b></td><td>0원</td></tr>
+            <tr><td>일반 카드 (해외 이용 수수료 1.25%)</td><td>+1,625원</td><td>131,625원</td><td>+1,625원</td></tr>
+            <tr><td>일반 카드 + DCC 5%를 골랐을 때</td><td>+5,000원(환전) + 1.25%</td><td>138,206원</td><td>+8,206원</td></tr>
+            <tr><td>일반 카드 + DCC 8%를 골랐을 때</td><td>+10,400원(환전) + 1.25%</td><td>142,155원</td><td>+12,155원</td></tr>
+            <tr><td>일반 카드 + 결제 플랫폼 수수료 3%</td><td>+3,900원 + 1.25%</td><td>135,574원</td><td>+5,574원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>같은 100달러인데 DCC를 고르면 원금 대비 8,000원 넘게 더 나갈 수 있어요. 1.25% 수수료보다 DCC 3~8%가 훨씬 크다는 점을 기억하면 좋아요. 반대로 소액 결제는 1.25% 수수료가 몇백 원 수준이라, 캐시백·적립이 좋은 카드를 쓰는 게 나을 수 있어요.</p>
+
+      <h2 id="dcc">4. DCC 함정과 막는 법</h2>
+      <p><b>DCC(Dynamic Currency Conversion, 원화 결제)</b>는 해외 가맹점이나 ATM이 결제 금액을 미리 원화로 바꿔서 보여 주는 서비스예요. 화면에는 "원화로 결제할까요? KRW 138,000원"처럼 나오고, 이용자가 원화를 고르면 가맹점 쪽 환율이 한 번 더 붙어요.</p>
+      <ul>
+        <li><b>화면에서 현지 통화를 고르세요.</b> "KRW"와 현지 통화(예: USD, CNY, JPY)가 함께 나오면 현지 통화를 선택하세요.</li>
+        <li><b>카드사 앱에서 해외원화결제 차단을 켜세요.</b> 설정 한 번이면 실수로 원화를 고르는 일을 막을 수 있어요.</li>
+        <li><b>ATM에서는 '변환 안 함'을 고르세요.</b> "Without Conversion" 또는 현지 통화 선택이에요.</li>
+        <li><b>영수증에 KRW가 찍혔는지 확인하세요.</b> 원화 결제로 처리됐다면 카드 결제는 취소하고 다시 결제해 달라고 요청하세요.</li>
+        <li><b>해외 쇼핑몰도 확인하세요.</b> 결제 통화가 KRW로 되어 있다면 원화 결제(DCC)일 수 있어요. 가능하면 현지 통화로 바꾸세요.</li>
+      </ul>
+
+      <h2 id="formula">5. 수수료를 계산하는 순서</h2>
+      <p>계산기들이 쓰는 순서를 글로 풀면 이래요.</p>
+      <ol>
+        <li><b>원금</b> = 외화 금액 × 환율</li>
+        <li><b>플랫폼 수수료</b>가 붙으면: 원금 × (1 + 플랫폼 수수료율)</li>
+        <li><b>카드 수수료</b>가 붙으면: 위 금액 × (1 + 카드 수수료율)</li>
+        <li><b>DCC</b>를 골랐다면: 가맹점 환율이 적용된 금액에 추가로 3~8%</li>
+      </ol>
+      <p>실제 청구에서는 카드사가 수수료를 어느 금액에 곱하는지, 환율을 언제 고시 환율로 확정하는지에 따라 몇 원 차이가 날 수 있어요. 그래도 순서를 이해해 두면 왜 총액이 예상보다 커졌는지 찾기 쉬워요.</p>
+      <p>중국 알리페이·위챗페이처럼 플랫폼 수수료가 따로 있는 결제는 <a href="../China-pay-calculator/">중국 결제 수수료 계산기</a>에서 금액별로 비교해 볼 수 있어요.</p>
+
+      <h2 id="faq">6. 자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>해외 결제 수수료 0원 카드는 정말 공짜인가요?</summary>
+          <p>카드사가 받는 국제브랜드 수수료와 해외서비스 수수료, 환전 수수료를 면제한다는 뜻이에요. 가맹점이나 결제 플랫폼이 따로 받는 수수료(예: 알리페이·위챗페이 200위안 초과 3%), 현지 ATM 운영사 수수료, 원화 결제(DCC) 선택에 따른 비용은 별도예요.</p>
+        </details>
+        <details>
+          <summary>원화 결제(DCC)를 고르면 얼마나 더 나가나요?</summary>
+          <p>금융감독원 안내를 바탕으로 한 보도에서는 해외에서 원화로 결제할 때 약 3~8%가 더 붙을 수 있다고 설명해요. 금액이 크면 차이도 커지니, 결제 화면에서 통화를 고를 수 있다면 현지 통화를 선택하고 카드사 앱에서 해외원화결제 차단을 켜 두는 편이 안전해요.</p>
+        </details>
+        <details>
+          <summary>환율 우대 100%는 무슨 뜻인가요?</summary>
+          <p>원화를 외화로 바꿀 때 적용되는 환율 스프레드(수수료)를 빼준다는 뜻이에요. 다만 살 때만 우대하는지 팔 때도 우대하는지, 무료 통화가 몇 종인지, 이벤트 기간이 있는지는 카드마다 달라요.</p>
+        </details>
+        <details>
+          <summary>해외 ATM에서 "수수료 무료"인데 왜 돈이 빠져나가나요?</summary>
+          <p>카드사가 받는 인출 수수료는 면제돼도 현지 ATM 운영사가 따로 받는 기기 수수료는 붙을 수 있어요. 또 월 무료 횟수나 금액 한도를 넘으면 초과분에 수수료가 붙어요.</p>
+        </details>
+        <details>
+          <summary>수수료가 붙는 순서를 바꿀 수 있나요?</summary>
+          <p>이용자가 정할 수 있는 것은 어느 카드를 쓸지, 어느 통화로 결제할지, 결제를 나눌지 정도예요. 플랫폼 수수료는 결제 전에 화면에 표시되는 경우가 많으니 확정 전에 확인하는 것이 가장 확실한 방법이에요.</p>
+        </details>
+      </div>
+
+      <h2>참고한 자료</h2>
+      <ul class="sources">
+        <li>각 카드사 공개 안내: KB국민카드 해외 이용 수수료 안내(비자 1.0~1.1%, 마스터 1.0%, 유니온페이 0.6~0.8% + 해외서비스 0.25%), 하나카드·신한카드·토스뱅크·트래블월렛 공개 안내(2026년 10~12월 확인)</li>
+        <li>금융감독원의 해외 원화결제(DCC) 유의 안내를 바탕으로 한 언론 보도(원화 결제 시 약 3~8% 추가 수수료 가능)</li>
+        <li>상하이시 정부 한국어 포털, <a href="https://korean.shanghai.gov.cn/ko-BankingServices/20261027/9a5ea8a255ef4475b5e5dd5d7e134525.html" target="_blank" rel="noopener">해외 발급 카드로 상하이에서 결제하는 방법</a> (2026년 10월 27일) — 알리페이·위챗페이 200위안·3% 기준</li>
+      </ul>
+
+      <div class="next">
+        <b>이어서 읽으면 좋은 글</b>
+        <ul>
+          <li><a href="calculator-guide.html">ClearCalc Lab 계산기 사용 가이드 — 두 계산기 활용법</a></li>
+          <li><a href="../China-pay-calculator/card-comparison.html">중국 결제 카드 비교 — 트래블로그 유니온페이 vs 트래블월렛 vs 일반 카드</a></li>
+          <li><a href="../China-pay-calculator/alipay-wechat-fee-guide.html">알리페이·위챗페이 수수료 완전 정리 — 200위안·3% 규칙과 한도</a></li>
+          <li><a href="./">가이드 전체 보기</a></li>
+        </ul>
+      </div>
+
+      <p class="author">이 글은 ClearCalc Lab 편집팀이 작성하고 2026년 12월 19일에 마지막으로 확인했어요. 수수료율과 조건은 카드사·상품마다 다르고 바뀔 수 있으니 실제 청구 전 카드사 안내를 확인하세요. 이 사이트는 카드사와 제휴 관계가 없어요.</p>
+      <p class="updated">최종 정리: 2026년 12월 19일</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav class="fnav" aria-label="사이트 안내">
+      <a href="../">홈</a><a href="./">가이드</a><a href="../about.html">소개</a><a href="../contact.html">연락처</a><a href="../privacy.html">개인정보처리방침</a><a href="../terms.html">이용약관</a>
+    </nav>
+    <p class="footer-legal">© 2026 ClearCalc Lab · TrueBridge Group · 문의: <a href="mailto:hello@koreanlaunchstudio.com">hello@koreanlaunchstudio.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
